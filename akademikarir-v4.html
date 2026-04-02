@@ -1,0 +1,2675 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AkademiKarir.id — Panduan Karir Indonesia 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:       #f5f3ff;
+  --bg2:      #ede9fe;
+  --surface:  rgba(255,255,255,0.85);
+  --surface2: rgba(255,255,255,0.97);
+  --border:   rgba(109,72,220,0.10);
+  --border2:  rgba(109,72,220,0.18);
+  --text:     #1a1035;
+  --text2:    rgba(26,16,53,0.65);
+  --text3:    rgba(26,16,53,0.35);
+  --accent:   #6d48dc;
+  --accent2:  #8b5cf6;
+  --cyan:     #0ea5e9;
+  --green:    #059669;
+  --orange:   #ea580c;
+  --red:      #dc2626;
+  --yellow:   #d97706;
+  --card-shadow: 0 2px 12px rgba(109,72,220,0.10), 0 1px 3px rgba(109,72,220,0.07);
+  --card-shadow-hover: 0 8px 32px rgba(109,72,220,0.18), 0 2px 8px rgba(109,72,220,0.10);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+/* ── Premium selection style ── */
+::selection { background: rgba(109,72,220,0.18); color: #1a1035; }
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(ellipse 80% 60% at 0% 0%, rgba(139,92,246,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 100% 100%, rgba(14,165,233,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 50% 50%, rgba(109,72,220,0.04) 0%, transparent 70%);
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: rgba(109,72,220,0.05); }
+::-webkit-scrollbar-thumb { background: rgba(109,72,220,0.25); border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(109,72,220,0.4); }
+
+/* ─── BACKGROUND GLOW ─── */
+.bg-glow {
+  position: fixed; inset: 0; z-index: 0;
+  pointer-events: none; overflow: hidden;
+}
+.bg-glow::before {
+  content: '';
+  position: absolute; width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(109,72,220,0.07) 0%, transparent 70%);
+  top: -200px; left: -200px;
+}
+.bg-glow::after {
+  content: '';
+  position: absolute; width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(14,165,233,0.06) 0%, transparent 70%);
+  bottom: -150px; right: -100px;
+}
+
+/* ─────────────────────────────────────
+   TOP NAV
+───────────────────────────────────── */
+.topnav {
+  position: sticky; top: 0; z-index: 999;
+  background: rgba(245,243,255,0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(109,72,220,0.12);
+  padding: 0 24px;
+  height: 58px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px;
+  box-shadow: 0 1px 0 rgba(109,72,220,0.06), 0 4px 16px rgba(109,72,220,0.06);
+}
+
+.nav-brand {
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none; flex-shrink: 0;
+}
+.nav-logo {
+  width: 32px; height: 32px; border-radius: 9px;
+  background: linear-gradient(135deg, var(--accent), var(--cyan));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+}
+.nav-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: 15px; letter-spacing: -0.5px;
+  color: var(--text);
+}
+.nav-title span { color: var(--accent2); }
+
+.nav-center {
+  flex: 1; display: flex; justify-content: center;
+}
+
+.nav-pill {
+  display: flex; align-items: center; gap: 4px;
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(109,72,220,0.12);
+  border-radius: 100px;
+  padding: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+  box-shadow: 0 1px 4px rgba(109,72,220,0.08);
+}
+.nav-pill::-webkit-scrollbar { display: none; }
+
+.nav-pill-btn {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px; font-weight: 700;
+  padding: 5px 12px; border-radius: 100px;
+  border: none; cursor: pointer;
+  background: transparent; color: var(--text3);
+  white-space: nowrap; transition: all 0.2s;
+  flex-shrink: 0;
+  letter-spacing: 0.2px;
+}
+.nav-pill-btn:hover { color: var(--text2); background: var(--surface2); }
+.nav-pill-btn.active { background: var(--accent); color: #fff; }
+
+.nav-right {
+  display: flex; align-items: center; gap: 10px;
+  flex-shrink: 0;
+}
+.live-badge {
+  display: flex; align-items: center; gap: 5px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px; color: var(--green);
+  background: rgba(5,150,105,0.08);
+  border: 1px solid rgba(5,150,105,0.2);
+  padding: 3px 9px; border-radius: 100px;
+}
+.live-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--green);
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+.progress-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px; color: var(--accent);
+  background: rgba(109,72,220,0.08);
+  border: 1px solid rgba(109,72,220,0.18);
+  padding: 3px 10px; border-radius: 100px;
+}
+
+/* ─────────────────────────────────────
+   CAREER PILL NAV (below topnav)
+   — also the mobile karir selector
+───────────────────────────────────── */
+.karir-nav {
+  position: sticky; top: 58px; z-index: 98;
+  background: rgba(245,243,255,0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(109,72,220,0.10);
+  box-shadow: 0 4px 12px rgba(109,72,220,0.05);
+  display: flex; align-items: center;
+  padding: 0 24px;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.karir-nav::-webkit-scrollbar { display: none; }
+
+.karir-btn {
+  display: flex; align-items: center; gap: 7px;
+  padding: 14px 18px;
+  border: none; background: transparent;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px; font-weight: 600;
+  color: var(--text3); cursor: pointer;
+  white-space: nowrap; flex-shrink: 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  position: relative;
+}
+.karir-btn:hover { color: var(--text2); }
+.karir-btn.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+.karir-btn .kb-emoji { font-size: 15px; }
+.karir-btn .kb-badge {
+  font-size: 8px; font-weight: 800;
+  padding: 1px 5px; border-radius: 4px;
+  letter-spacing: 0.5px; text-transform: uppercase;
+}
+.kb-badge.hot { background: rgba(248,113,113,0.12); color: #f87171; }
+.kb-badge.new { background: rgba(34,211,238,0.10); color: var(--cyan); }
+
+/* ─────────────────────────────────────
+   MAIN CONTENT AREA — TWO COLUMN
+───────────────────────────────────── */
+.page-wrapper {
+  position: relative; z-index: 1;
+  max-width: 1280px; margin: 0 auto;
+  padding: 0 24px 80px;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 28px;
+  align-items: start;
+}
+.main {
+  min-width: 0;
+}
+
+/* ─────────────────────────────────────
+   RIGHT SIDEBAR
+───────────────────────────────────── */
+.sidebar {
+  position: sticky;
+  top: calc(58px + 44px + 16px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Sidebar card base */
+.sb-card {
+  background: rgba(255,255,255,0.88);
+  border: 1px solid var(--border2);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 2px 14px rgba(109,72,220,0.08);
+  transition: box-shadow 0.2s;
+  overflow: hidden;
+  position: relative;
+}
+.sb-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  border-radius: 18px 18px 0 0;
+}
+.sb-card.purple::before { background: linear-gradient(90deg, var(--accent), #c084fc); }
+.sb-card.cyan::before   { background: linear-gradient(90deg, var(--cyan), #34d399); }
+.sb-card.orange::before { background: linear-gradient(90deg, var(--orange), var(--yellow)); }
+.sb-card.green::before  { background: linear-gradient(90deg, var(--green), var(--cyan)); }
+.sb-card.red::before    { background: linear-gradient(90deg, #f43f5e, var(--orange)); }
+
+.sb-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 13px;
+  color: var(--text); margin-bottom: 14px;
+  letter-spacing: -0.3px;
+  display: flex; align-items: center; gap: 7px;
+}
+.sb-title-icon { font-size: 15px; }
+
+/* --- Salary Snapshot (Heatmap-style) --- */
+.salary-heatmap { display: flex; flex-direction: column; gap: 7px; }
+.sh-row {
+  display: flex; align-items: center; gap: 9px;
+}
+.sh-label {
+  font-size: 10.5px; color: var(--text2); font-weight: 600;
+  width: 76px; flex-shrink: 0; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis;
+}
+.sh-bar-wrap { flex: 1; height: 20px; background: rgba(109,72,220,0.06); border-radius: 6px; overflow: hidden; position: relative; }
+.sh-bar {
+  height: 100%; border-radius: 6px;
+  display: flex; align-items: center; justify-content: flex-end;
+  padding-right: 7px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.5px; font-weight: 700; color: #fff;
+  transition: width 1.2s cubic-bezier(0.16,1,0.3,1);
+  white-space: nowrap;
+}
+.sh-row:nth-child(1) .sh-bar { background: linear-gradient(90deg, #059669, #34d399); }
+.sh-row:nth-child(2) .sh-bar { background: linear-gradient(90deg, #0ea5e9, #22d3ee); }
+.sh-row:nth-child(3) .sh-bar { background: linear-gradient(90deg, #6d48dc, #c084fc); }
+.sh-row:nth-child(4) .sh-bar { background: linear-gradient(90deg, #d97706, #f59e0b); }
+.sh-row:nth-child(5) .sh-bar { background: linear-gradient(90deg, #ea580c, #f87171); }
+.sh-row:nth-child(6) .sh-bar { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+.sh-row:nth-child(7) .sh-bar { background: linear-gradient(90deg, #047857, #34d399); }
+.sh-row:nth-child(8) .sh-bar { background: linear-gradient(90deg, #8b5cf6, #f0abfc); }
+.sh-row:nth-child(9) .sh-bar { background: linear-gradient(90deg, #dc2626, #fb7185); }
+.sh-row:nth-child(10) .sh-bar { background: linear-gradient(90deg, #65a30d, #a3e635); }
+
+/* --- Quick Picks --- */
+.qp-list { display: flex; flex-direction: column; gap: 7px; }
+.qp-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 12px;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid var(--border);
+  border-radius: 10px; cursor: pointer;
+  transition: all 0.18s;
+}
+.qp-item:hover {
+  border-color: rgba(109,72,220,0.25);
+  background: var(--surface2);
+  transform: translateX(3px);
+}
+.qp-emoji { font-size: 17px; flex-shrink: 0; }
+.qp-right { flex: 1; min-width: 0; }
+.qp-name { font-size: 12px; font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qp-sal { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--text3); margin-top: 1px; }
+.qp-arrow { color: var(--text3); font-size: 11px; flex-shrink: 0; transition: transform 0.18s; }
+.qp-item:hover .qp-arrow { transform: translateX(3px); color: var(--accent); }
+
+/* --- Skill Demand Radar --- */
+.demand-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.demand-item {
+  background: rgba(255,255,255,0.6);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  position: relative; overflow: hidden;
+}
+.demand-item::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+}
+.demand-item.hot::after  { background: linear-gradient(90deg, #f43f5e, #fb923c); }
+.demand-item.high::after { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+.demand-item.good::after { background: linear-gradient(90deg, #10b981, #34d399); }
+.demand-name { font-size: 11.5px; font-weight: 700; color: var(--text); }
+.demand-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8px; letter-spacing: 0.3px; font-weight: 700;
+  padding: 2px 6px; border-radius: 4px;
+  margin-top: 4px; display: inline-block;
+}
+.demand-item.hot  .demand-tag { background: rgba(244,63,94,0.10); color: #f43f5e; }
+.demand-item.high .demand-tag { background: rgba(245,158,11,0.10); color: #d97706; }
+.demand-item.good .demand-tag { background: rgba(16,185,129,0.10); color: #059669; }
+
+/* --- Study Tip of the Day --- */
+.tip-body {
+  font-size: 12.5px; line-height: 1.8;
+  color: var(--text2); position: relative;
+  padding-left: 12px;
+  border-left: 2px solid var(--accent2);
+}
+.tip-author {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px; letter-spacing: 1px;
+  color: var(--text3); text-transform: uppercase;
+  margin-top: 10px;
+}
+.tip-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; }
+.tip-dots { display: flex; gap: 5px; }
+.tip-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: rgba(109,72,220,0.15);
+  transition: background 0.2s, transform 0.2s;
+}
+.tip-dot.active { background: var(--accent); transform: scale(1.4); }
+.tip-btn {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px; font-weight: 700;
+  color: var(--accent); cursor: pointer;
+  border: 1px solid rgba(109,72,220,0.2);
+  background: rgba(109,72,220,0.06);
+  padding: 3px 10px; border-radius: 100px;
+  transition: all 0.18s;
+}
+.tip-btn:hover { background: rgba(109,72,220,0.14); }
+
+/* --- Mini Checklist --- */
+.mini-check-list { display: flex; flex-direction: column; gap: 7px; }
+.mc-item {
+  display: flex; align-items: center; gap: 9px;
+  font-size: 12px; color: var(--text2); cursor: pointer;
+  transition: color 0.18s;
+  padding: 4px 0;
+}
+.mc-item:hover { color: var(--text); }
+.mc-box {
+  width: 16px; height: 16px; border-radius: 5px;
+  border: 1.5px solid rgba(109,72,220,0.3);
+  background: rgba(255,255,255,0.7);
+  flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; transition: all 0.18s;
+}
+.mc-item.done .mc-box {
+  background: var(--accent); border-color: var(--accent); color: white;
+}
+.mc-item.done > span:last-child { text-decoration: line-through; opacity: 0.5; }
+
+/* --- Countdown / Stats --- */
+.sb-stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.sb-stat-box {
+  background: rgba(255,255,255,0.6);
+  border: 1px solid var(--border);
+  border-radius: 12px; padding: 12px;
+  text-align: center;
+}
+.sb-stat-num {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: 22px;
+  letter-spacing: -1px; color: var(--text);
+  line-height: 1;
+}
+.sb-stat-num.accent { color: var(--accent); }
+.sb-stat-num.green  { color: var(--green);  }
+.sb-stat-num.cyan   { color: var(--cyan);   }
+.sb-stat-num.orange { color: var(--orange); }
+.sb-stat-label {
+  font-size: 10px; color: var(--text3);
+  font-weight: 600; margin-top: 5px;
+  line-height: 1.3;
+}
+
+/* --- Trending tools --- */
+.trending-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.trend-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 11px; border-radius: 100px;
+  font-size: 11px; font-weight: 700;
+  border: 1px solid; cursor: default;
+  transition: all 0.18s;
+}
+.trend-pill:hover { transform: translateY(-1px); box-shadow: 0 3px 12px rgba(0,0,0,0.08); }
+.tp-p { background: rgba(109,72,220,0.07); color: var(--accent); border-color: rgba(109,72,220,0.2); }
+.tp-b { background: rgba(14,165,233,0.07); color: var(--cyan); border-color: rgba(14,165,233,0.2); }
+.tp-g { background: rgba(5,150,105,0.07); color: var(--green); border-color: rgba(5,150,105,0.2); }
+.tp-o { background: rgba(234,88,12,0.07); color: var(--orange); border-color: rgba(234,88,12,0.2); }
+.tp-r { background: rgba(220,38,38,0.07); color: var(--red); border-color: rgba(220,38,38,0.2); }
+.tp-y { background: rgba(217,119,6,0.07); color: var(--yellow); border-color: rgba(217,119,6,0.2); }
+
+@media (max-width: 1024px) {
+  .page-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .sidebar { position: static; }
+}
+
+@media (max-width: 768px) {
+  .page-wrapper { padding: 0 16px 60px; gap: 20px; }
+}
+
+/* ─────────────────────────────────────
+   CAREER PANEL
+───────────────────────────────────── */
+.career-panel { display: none; }
+.career-panel.active { display: block; animation: panelIn 0.3s ease; }
+@keyframes panelIn { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+
+/* Hero */
+.panel-hero {
+  padding: 36px 0 28px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 28px;
+}
+.hero-top {
+  display: flex; align-items: flex-start; gap: 18px;
+  margin-bottom: 20px;
+}
+.hero-emoji {
+  width: 56px; height: 56px; border-radius: 16px;
+  background: linear-gradient(135deg, rgba(124,90,246,0.15), rgba(34,211,238,0.08));
+  border: 1px solid rgba(124,90,246,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; flex-shrink: 0;
+}
+.hero-info { flex: 1; }
+.hero-cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.5px; letter-spacing: 3px;
+  color: var(--accent2); text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.hero-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: clamp(24px, 4vw, 36px);
+  letter-spacing: -1.2px; line-height: 1.05;
+  color: var(--text);
+}
+.hero-subtitle {
+  font-size: 13.5px; color: var(--text2);
+  line-height: 1.75; margin-top: 8px;
+}
+
+/* Stats row */
+.hero-stats {
+  display: flex; gap: 10px; flex-wrap: wrap;
+}
+.stat-chip {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 10px 16px; border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  min-width: 90px; transition: all 0.25s;
+  box-shadow: 0 1px 6px rgba(109,72,220,0.07);
+}
+.stat-chip:hover { border-color: rgba(109,72,220,0.25); background: var(--surface2); box-shadow: var(--card-shadow); }
+.stat-chip-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8px; letter-spacing: 1.5px;
+  color: var(--text3); text-transform: uppercase;
+}
+.stat-chip-val {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 14px;
+  color: var(--text); letter-spacing: -0.3px;
+  white-space: nowrap;
+}
+.stat-chip-val.green { color: var(--green); }
+.stat-chip-val.orange { color: var(--orange); }
+
+/* Progress bar */
+.progress-bar-wrap {
+  margin-bottom: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+.pb-top {
+  display: flex; justify-content: space-between;
+  align-items: center; margin-bottom: 8px;
+}
+.pb-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px; letter-spacing: 2px;
+  color: var(--text3); text-transform: uppercase;
+}
+.pb-pct {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px; color: var(--green); font-weight: 600;
+}
+.pb-track {
+  height: 5px; background: rgba(109,72,220,0.08);
+  border-radius: 100px; overflow: hidden;
+}
+.pb-fill {
+  height: 100%; border-radius: 100px;
+  background: linear-gradient(90deg, var(--green), var(--accent), var(--cyan));
+  transition: width 0.8s cubic-bezier(0.16,1,0.3,1);
+}
+
+/* ─────────────────────────────────────
+   TABS (inside each panel)
+───────────────────────────────────── */
+.tabs-row {
+  display: flex; gap: 4px; flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.tab-btn {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700; font-size: 12px;
+  padding: 8px 16px; border-radius: 100px;
+  border: 1px solid var(--border);
+  background: var(--surface); color: var(--text3);
+  cursor: pointer; transition: all 0.18s;
+  white-space: nowrap;
+}
+.tab-btn:hover { color: var(--text2); border-color: var(--border2); }
+.tab-btn.active {
+  background: rgba(109,72,220,0.10);
+  border-color: rgba(109,72,220,0.30);
+  color: var(--accent);
+  box-shadow: 0 2px 8px rgba(109,72,220,0.12);
+}
+
+/* Tab panes */
+.tab-pane { display: none; }
+.tab-pane.active { display: block; animation: paneIn 0.22s ease; }
+@keyframes paneIn { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+
+/* ─────────────────────────────────────
+   CONTENT COMPONENTS
+───────────────────────────────────── */
+
+/* Section heading */
+.sec-head { margin-bottom: 20px; }
+.sec-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px; letter-spacing: 3px;
+  color: var(--accent2); text-transform: uppercase;
+  margin-bottom: 8px;
+  display: flex; align-items: center; gap: 8px;
+}
+.sec-eyebrow::after {
+  content: ''; flex: 1; height: 1px;
+  background: linear-gradient(90deg, rgba(124,90,246,0.3), transparent);
+}
+.sec-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 20px;
+  letter-spacing: -0.5px; color: var(--text);
+  margin-bottom: 4px;
+}
+.sec-body {
+  font-size: 14px; line-height: 1.9;
+  color: var(--text2);
+}
+.sec-body p { margin-bottom: 12px; }
+.sec-body strong { color: var(--text); font-weight: 700; }
+.sec-body em { color: var(--cyan); font-style: normal; }
+
+/* divider */
+.divider { height: 1px; background: var(--border); margin: 28px 0; }
+
+.callout {
+  border-left: 3px solid var(--orange);
+  background: rgba(234,88,12,0.05);
+  padding: 14px 18px; border-radius: 0 12px 12px 0;
+  margin: 20px 0; font-size: 13.5px;
+  line-height: 1.75; color: var(--text2);
+}
+.callout .callout-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8px; letter-spacing: 1.5px;
+  color: var(--orange); text-transform: uppercase;
+  margin-bottom: 5px; font-weight: 700;
+}
+.callout.info { border-left-color: var(--cyan); background: rgba(14,165,233,0.05); }
+.callout.info .callout-label { color: var(--cyan); }
+.callout.success { border-left-color: var(--green); background: rgba(5,150,105,0.05); }
+.callout.success .callout-label { color: var(--green); }
+
+/* Highlight box */
+.highlight-box {
+  background: linear-gradient(135deg, rgba(124,90,246,0.07), rgba(34,211,238,0.03));
+  border: 1px solid rgba(124,90,246,0.16);
+  border-radius: 14px; padding: 20px 22px;
+  margin: 20px 0; position: relative; overflow: hidden;
+}
+.highlight-box::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 1.5px;
+  background: linear-gradient(90deg, var(--accent), var(--cyan));
+}
+.hb-title {
+  font-family: 'Sora', sans-serif;
+  font-size: 15px; font-weight: 700;
+  margin-bottom: 8px; color: var(--text);
+}
+.hb-body { font-size: 13.5px; line-height: 1.85; color: var(--text2); }
+.hb-body strong { color: var(--accent2); }
+
+/* Checklist */
+.checklist { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.checklist li {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 13.5px; line-height: 1.65; color: var(--text2);
+  padding: 11px 14px;
+  background: rgba(255,255,255,0.85); border: 1px solid var(--border);
+  border-radius: 10px; transition: all 0.22s;
+  box-shadow: 0 1px 4px rgba(109,72,220,0.05);
+}
+.checklist li:hover { border-color: rgba(109,72,220,0.2); background: var(--surface2); transform: translateX(3px); box-shadow: 0 4px 16px rgba(109,72,220,0.10); }
+.checklist li::before { content: '→'; color: var(--accent2); font-weight: 700; flex-shrink: 0; font-family: 'JetBrains Mono', monospace; margin-top: 1px; }
+
+/* ─── ROADMAP STEPS ─── */
+.steps { display: flex; flex-direction: column; gap: 0; }
+.step-item {
+  display: grid; grid-template-columns: 44px 1fr;
+  position: relative;
+}
+.step-item::before {
+  content: ''; position: absolute;
+  left: 21px; top: 52px; bottom: 0; width: 2px;
+  background: linear-gradient(180deg, var(--border2), transparent);
+}
+.step-item:last-child::before { display: none; }
+.step-left { display: flex; flex-direction: column; align-items: center; padding-top: 10px; }
+.step-num {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--surface2); border: 2px solid var(--border);
+  color: var(--text2); font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: 12px;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; z-index: 1; flex-shrink: 0; transition: all 0.3s;
+}
+.step-num.current {
+  background: rgba(124,90,246,0.18);
+  border-color: var(--accent); color: var(--accent2);
+  box-shadow: 0 0 0 4px rgba(124,90,246,0.08);
+}
+.step-num.done { background: rgba(52,211,153,0.12); border-color: var(--green); color: var(--green); }
+.step-right { padding: 8px 0 28px 16px; }
+.step-phase {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px; letter-spacing: 2px;
+  color: var(--text3); text-transform: uppercase; margin-bottom: 3px;
+}
+.step-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 15px;
+  color: var(--text); margin-bottom: 6px; letter-spacing: -0.3px;
+}
+.step-desc { font-size: 13px; color: var(--text2); line-height: 1.75; margin-bottom: 12px; }
+
+.step-tasks { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.task {
+  display: flex; align-items: flex-start; gap: 8px;
+  font-size: 13px; color: var(--text2); line-height: 1.6;
+}
+.task-check {
+  width: 16px; height: 16px; border-radius: 4px;
+  border: 2px solid var(--border2); flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9px; cursor: pointer; transition: all 0.2s; margin-top: 2px;
+}
+.task-check:hover { border-color: var(--accent); }
+.task-check.checked { background: rgba(52,211,153,0.12); border-color: var(--green); color: var(--green); }
+
+.step-dur {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-family: 'JetBrains Mono', monospace; font-size: 9px;
+  color: var(--orange); background: rgba(251,146,60,0.07);
+  border: 1px solid rgba(251,146,60,0.16);
+  padding: 3px 9px; border-radius: 6px; margin-bottom: 10px;
+}
+.step-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.step-link {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 7px 13px; border-radius: 8px;
+  font-family: 'JetBrains Mono', monospace; font-size: 10.5px;
+  text-decoration: none; background: var(--surface2);
+  border: 1px solid var(--border); color: var(--text2);
+  transition: all 0.2s;
+}
+.step-link:hover { background: rgba(124,90,246,0.1); border-color: rgba(124,90,246,0.3); color: var(--text); transform: translateY(-1px); }
+.step-link.free::after {
+  content: 'FREE'; font-size: 7px;
+  background: rgba(52,211,153,0.1); color: var(--green);
+  border: 1px solid rgba(52,211,153,0.2); padding: 1px 4px;
+  border-radius: 3px; letter-spacing: 0.5px;
+}
+
+/* ─── SKILL GRID ─── */
+.skill-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 10px;
+}
+.skill-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 13px; padding: 16px;
+  transition: all 0.2s; cursor: default;
+}
+.skill-card:hover {
+  border-color: rgba(124,90,246,0.3);
+  background: var(--surface2); transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+.sc-icon { font-size: 22px; margin-bottom: 10px; display: block; }
+.sc-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.sc-level {
+  font-family: 'JetBrains Mono', monospace; font-size: 8.5px;
+  color: var(--text3); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 8px;
+}
+.sc-bar { height: 3px; background: rgba(255,255,255,0.06); border-radius: 100px; overflow: hidden; }
+.sc-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, var(--green), var(--accent)); }
+
+/* ─── SALARY BARS ─── */
+.salary-wrap {
+  border: 1px solid var(--border); border-radius: 14px;
+  overflow: hidden; background: rgba(255,255,255,0.02);
+}
+.salary-row {
+  display: grid; grid-template-columns: 145px 1fr 110px;
+  align-items: center; gap: 16px;
+  padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  transition: background 0.15s; position: relative;
+}
+.salary-row:last-child { border-bottom: none; }
+.salary-row:hover { background: rgba(124,90,246,0.04); }
+.sr-label { font-size: 13px; font-weight: 600; color: var(--text2); }
+.sr-track { height: 6px; background: rgba(255,255,255,0.06); border-radius: 100px; overflow: hidden; }
+.sr-fill { height: 100%; border-radius: 100px; transition: width 1.2s cubic-bezier(0.16,1,0.3,1); }
+.salary-row:nth-child(1) .sr-fill { background: linear-gradient(90deg, #34d399, #22d3ee); }
+.salary-row:nth-child(2) .sr-fill { background: linear-gradient(90deg, #22d3ee, #8b5cf6); }
+.salary-row:nth-child(3) .sr-fill { background: linear-gradient(90deg, #8b5cf6, #ec4899); }
+.salary-row:nth-child(4) .sr-fill { background: linear-gradient(90deg, #f59e0b, #ef4444); }
+.sr-val {
+  font-family: 'Sora', sans-serif; font-weight: 700;
+  font-size: 13px; text-align: right; white-space: nowrap;
+}
+.salary-row:nth-child(1) .sr-val { color: #34d399; }
+.salary-row:nth-child(2) .sr-val { color: #22d3ee; }
+.salary-row:nth-child(3) .sr-val { color: #a78bfa; }
+.salary-row:nth-child(4) .sr-val { color: #fbbf24; }
+
+/* ─── RESOURCE TABLE ─── */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px; }
+.res-table {
+  width: 100%; border-collapse: collapse;
+  font-size: 13px; border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.res-table th {
+  font-family: 'JetBrains Mono', monospace; font-size: 8.5px;
+  letter-spacing: 2px; text-transform: uppercase;
+  color: var(--text3); padding: 11px 16px; text-align: left;
+  background: rgba(124,90,246,0.05); border-bottom: 1px solid var(--border);
+}
+.res-table td {
+  padding: 13px 16px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  vertical-align: middle; color: var(--text2); line-height: 1.55;
+}
+.res-table tr:last-child td { border-bottom: none; }
+.res-table tr:hover td { background: rgba(124,90,246,0.04); }
+.res-table a { color: var(--cyan); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+.res-table a:hover { color: var(--accent2); }
+
+.tag {
+  display: inline-block; padding: 2px 9px; border-radius: 100px;
+  font-family: 'JetBrains Mono', monospace; font-size: 8px;
+  font-weight: 700; letter-spacing: 0.8px; white-space: nowrap;
+}
+.tag-free { background: rgba(52,211,153,0.08); color: var(--green); border: 1px solid rgba(52,211,153,0.2); }
+.tag-paid { background: rgba(245,158,11,0.08); color: var(--yellow); border: 1px solid rgba(245,158,11,0.2); }
+.tag-cert { background: rgba(34,211,238,0.08); color: var(--cyan); border: 1px solid rgba(34,211,238,0.2); }
+
+/* ─── GLOSSARY ─── */
+.gloss-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.gloss-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; transition: all 0.2s;
+}
+.gloss-card:hover { border-color: rgba(124,90,246,0.3); background: var(--surface2); }
+.gloss-term {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 14px;
+  color: var(--accent2); margin-bottom: 7px;
+}
+.gloss-def { font-size: 12.5px; line-height: 1.75; color: var(--text2); }
+
+/* ─── QUIZ ─── */
+.quiz-wrap {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 14px; padding: 22px; position: relative; overflow: hidden;
+}
+.quiz-wrap::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--cyan));
+}
+.quiz-q { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 16px; line-height: 1.65; }
+.quiz-opts { display: flex; flex-direction: column; gap: 8px; }
+.quiz-opt {
+  padding: 12px 16px; border-radius: 10px;
+  background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+  font-size: 13.5px; color: var(--text2); cursor: pointer; transition: all 0.18s;
+}
+.quiz-opt:hover { border-color: rgba(124,90,246,0.35); background: rgba(124,90,246,0.07); color: var(--text); }
+.quiz-opt.correct { border-color: var(--green); background: rgba(52,211,153,0.08); color: var(--green); pointer-events: none; }
+.quiz-opt.wrong { border-color: var(--red); background: rgba(248,113,113,0.08); color: var(--red); pointer-events: none; }
+.quiz-result { display: none; margin-top: 14px; padding: 12px 16px; border-radius: 10px; font-size: 13px; line-height: 1.65; }
+.quiz-result.show { display: block; }
+.quiz-result.correct { background: rgba(52,211,153,0.07); border: 1px solid rgba(52,211,153,0.18); color: var(--green); }
+.quiz-result.wrong { background: rgba(248,113,113,0.07); border: 1px solid rgba(248,113,113,0.18); color: var(--red); }
+.quiz-next {
+  display: none; margin-top: 12px; padding: 10px 20px;
+  background: rgba(124,90,246,0.12); border: 1px solid rgba(124,90,246,0.28);
+  color: var(--accent2); border-radius: 10px; font-size: 13px; font-weight: 600;
+  cursor: pointer; transition: all 0.2s; font-family: 'Plus Jakarta Sans', sans-serif;
+}
+.quiz-next.show { display: inline-flex; align-items: center; gap: 6px; }
+.quiz-next:hover { background: rgba(124,90,246,0.22); }
+
+/* ─── FAQ ─── */
+.faq-list { display: flex; flex-direction: column; gap: 8px; }
+.faq-item { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.faq-q {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px; cursor: pointer;
+  background: rgba(255,255,255,0.02);
+  font-size: 13.5px; font-weight: 600; color: var(--text);
+  transition: background 0.18s; gap: 12px;
+}
+.faq-q:hover { background: rgba(255,255,255,0.04); }
+.faq-arrow { font-size: 10px; color: var(--text3); transition: transform 0.25s; flex-shrink: 0; }
+.faq-item.open .faq-arrow { transform: rotate(180deg); color: var(--accent2); }
+.faq-a { display: none; padding: 0 16px 14px; font-size: 13px; line-height: 1.8; color: var(--text2); }
+.faq-item.open .faq-a { display: block; }
+
+/* ─── INTERVIEW QUESTION LIST ─── */
+.interview-list { display: flex; flex-direction: column; gap: 8px; }
+.interview-q {
+  padding: 13px 16px; border-radius: 10px;
+  background: var(--surface); border: 1px solid var(--border);
+  font-size: 13px; color: var(--text2); line-height: 1.65;
+  transition: all 0.18s;
+}
+.interview-q:hover { border-color: rgba(124,90,246,0.25); color: var(--text); }
+.interview-q strong { color: var(--accent2); display: block; margin-bottom: 2px; font-size: 11px; font-family: 'JetBrains Mono', monospace; letter-spacing: 0.5px; text-transform: uppercase; }
+
+/* ─────────────────────────────────────
+   FOOTER TICKER
+───────────────────────────────────── */
+.ticker {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 997;
+  height: 40px;
+  background: rgba(245,243,255,0.95);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(109,72,220,0.12);
+  box-shadow: 0 -4px 20px rgba(109,72,220,0.07);
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent);
+}
+.ticker-track {
+  display: flex; gap: 6px;
+  white-space: nowrap; height: 100%; align-items: center;
+  animation: tickerLeft 32s linear infinite;
+}
+.ticker-track:hover { animation-play-state: paused; }
+@keyframes tickerLeft { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+.t-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 13px; border-radius: 100px;
+  border: 1px solid rgba(109,72,220,0.10);
+  background: rgba(255,255,255,0.8);
+  font-size: 11px; font-weight: 600; flex-shrink: 0;
+  box-shadow: 0 1px 4px rgba(109,72,220,0.06);
+}
+.t-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+.t-name { color: rgba(26,16,53,0.65); }
+.t-sal { font-family: 'JetBrains Mono', monospace; font-size: 9.5px; padding: 2px 7px; border-radius: 100px; }
+
+.tp-da .t-dot,.tp-da .t-sal { background: rgba(5,150,105,.08); color: #059669; border: 1px solid rgba(5,150,105,.18); } .tp-da .t-dot { background: #059669; border: none; }
+.tp-ai .t-dot,.tp-ai .t-sal { background: rgba(109,72,220,.08); color: #6d48dc; border: 1px solid rgba(109,72,220,.18); } .tp-ai .t-dot { background: #6d48dc; border: none; }
+.tp-fs .t-dot,.tp-fs .t-sal { background: rgba(14,165,233,.08); color: #0ea5e9; border: 1px solid rgba(14,165,233,.18); } .tp-fs .t-dot { background: #0ea5e9; border: none; }
+.tp-ux .t-dot,.tp-ux .t-sal { background: rgba(217,119,6,.08); color: #d97706; border: 1px solid rgba(217,119,6,.18); } .tp-ux .t-dot { background: #d97706; border: none; }
+.tp-cs .t-dot,.tp-cs .t-sal { background: rgba(220,38,38,.08); color: #dc2626; border: 1px solid rgba(220,38,38,.18); } .tp-cs .t-dot { background: #dc2626; border: none; }
+.tp-dm .t-dot,.tp-dm .t-sal { background: rgba(139,92,246,.08); color: #8b5cf6; border: 1px solid rgba(139,92,246,.18); } .tp-dm .t-dot { background: #8b5cf6; border: none; }
+.tp-cl .t-dot,.tp-cl .t-sal { background: rgba(14,165,233,.08); color: #0284c7; border: 1px solid rgba(14,165,233,.18); } .tp-cl .t-dot { background: #0284c7; border: none; }
+.tp-bd .t-dot,.tp-bd .t-sal { background: rgba(5,150,105,.08); color: #047857; border: 1px solid rgba(5,150,105,.18); } .tp-bd .t-dot { background: #047857; border: none; }
+.tp-cc .t-dot,.tp-cc .t-sal { background: rgba(234,88,12,.08); color: #ea580c; border: 1px solid rgba(234,88,12,.18); } .tp-cc .t-dot { background: #ea580c; border: none; }
+.tp-fi .t-dot,.tp-fi .t-sal { background: rgba(101,163,13,.08); color: #65a30d; border: 1px solid rgba(101,163,13,.18); } .tp-fi .t-dot { background: #65a30d; border: none; }
+
+/* ─────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────── */
+@media (max-width: 768px) {
+  .topnav { padding: 0 14px; height: 52px; }
+  .nav-center { display: none; }
+  .nav-title { font-size: 14px; }
+  .live-badge { font-size: 9px; }
+  .progress-badge { display: none; }
+
+  .karir-nav { top: 52px; padding: 0 8px; }
+  .karir-btn { padding: 12px 14px; font-size: 11.5px; }
+  .karir-btn .kb-badge { display: none; }
+
+  .main { padding: 0 16px 60px; }
+
+  .panel-hero { padding: 24px 0 20px; }
+  .hero-emoji { width: 48px; height: 48px; font-size: 24px; }
+  .hero-title { font-size: clamp(20px, 6vw, 28px); }
+  .hero-subtitle { font-size: 13px; }
+
+  .hero-stats { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .hero-stats::-webkit-scrollbar { display: none; }
+  .stat-chip { min-width: 82px; flex-shrink: 0; padding: 8px 12px; }
+  .stat-chip-val { font-size: 13px; }
+
+  .tabs-row { gap: 6px; }
+  .tab-btn { font-size: 11.5px; padding: 7px 13px; }
+
+  .skill-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .gloss-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+  .salary-row { grid-template-columns: 100px 1fr 85px; gap: 10px; padding: 11px 14px; }
+  .sr-label { font-size: 12px; }
+  .sr-val { font-size: 12px; }
+
+  .step-item { grid-template-columns: 38px 1fr; }
+  .step-num { width: 30px; height: 30px; font-size: 11px; }
+  .step-right { padding: 8px 0 22px 12px; }
+  .step-title { font-size: 14px; }
+
+  .sec-title { font-size: 17px; }
+  .sec-body { font-size: 13px; }
+}
+
+@media (max-width: 420px) {
+  .gloss-grid { grid-template-columns: 1fr; }
+  .salary-row { grid-template-columns: 88px 1fr 76px; gap: 8px; padding: 10px 12px; }
+  .tab-btn { font-size: 11px; padding: 6px 11px; }
+  .hero-top { gap: 12px; }
+}
+
+/* ══════════════════════════════════════════════
+   LANDING HERO SECTION
+══════════════════════════════════════════════ */
+.landing-hero {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 52px 24px 0;
+  overflow: hidden;
+  display: none;
+  grid-column: 1 / -1;
+}
+.landing-hero.visible { display: block; }
+
+/* Floating blobs */
+.lh-blob {
+  position: absolute; border-radius: 50%;
+  filter: blur(60px); pointer-events: none; z-index: 0;
+}
+.lh-blob-1 {
+  width: 340px; height: 340px;
+  background: radial-gradient(circle, rgba(109,72,220,0.14), transparent 70%);
+  top: -80px; right: -60px;
+  animation: blobFloat 8s ease-in-out infinite;
+}
+.lh-blob-2 {
+  width: 260px; height: 260px;
+  background: radial-gradient(circle, rgba(14,165,233,0.10), transparent 70%);
+  bottom: 0; left: -40px;
+  animation: blobFloat 10s ease-in-out infinite reverse;
+}
+@keyframes blobFloat {
+  0%,100% { transform: translate(0,0) scale(1); }
+  50% { transform: translate(16px,-20px) scale(1.06); }
+}
+
+/* Motivational tagline */
+.lh-tag {
+  position: relative; z-index: 1;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(109,72,220,0.08);
+  border: 1px solid rgba(109,72,220,0.18);
+  border-radius: 100px;
+  padding: 6px 16px 6px 10px;
+  margin-bottom: 22px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px; letter-spacing: 0.5px;
+  color: var(--accent);
+}
+.lh-tag-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--cyan));
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Main headline */
+.lh-headline {
+  position: relative; z-index: 1;
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: clamp(28px, 5.5vw, 48px);
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+.lh-headline .grad {
+  background: linear-gradient(135deg, var(--accent) 0%, #c084fc 50%, var(--cyan) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Sub */
+.lh-sub {
+  position: relative; z-index: 1;
+  font-size: 15px; line-height: 1.85;
+  color: var(--text2);
+  max-width: 580px;
+  margin-bottom: 32px;
+}
+.lh-sub strong { color: var(--text); font-weight: 700; }
+
+/* Stats strip */
+.lh-stats {
+  position: relative; z-index: 1;
+  display: flex; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+.lh-stat {
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.75);
+  border: 1px solid rgba(109,72,220,0.12);
+  border-radius: 14px;
+  padding: 12px 18px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 12px rgba(109,72,220,0.08);
+  transition: all 0.25s;
+}
+.lh-stat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(109,72,220,0.14);
+  border-color: rgba(109,72,220,0.22);
+}
+.lh-stat-icon {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; flex-shrink: 0;
+}
+.lh-stat-icon.purple { background: rgba(109,72,220,0.10); }
+.lh-stat-icon.blue   { background: rgba(14,165,233,0.10); }
+.lh-stat-icon.green  { background: rgba(5,150,105,0.10); }
+.lh-stat-icon.orange { background: rgba(234,88,12,0.10); }
+.lh-stat-num {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: 18px;
+  letter-spacing: -0.5px; color: var(--text);
+  line-height: 1;
+}
+.lh-stat-label {
+  font-size: 11px; color: var(--text3);
+  font-weight: 600; margin-top: 2px;
+}
+
+/* Motivational quote card */
+.lh-quote {
+  position: relative; z-index: 1;
+  background: linear-gradient(135deg, rgba(109,72,220,0.07) 0%, rgba(14,165,233,0.04) 100%);
+  border: 1px solid rgba(109,72,220,0.14);
+  border-radius: 20px;
+  padding: 28px 30px;
+  margin-bottom: 36px;
+  overflow: hidden;
+}
+.lh-quote::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--accent), #c084fc, var(--cyan));
+  border-radius: 20px 20px 0 0;
+}
+.lh-quote-mark {
+  font-family: 'Sora', sans-serif;
+  font-size: 72px; line-height: 0.6;
+  color: rgba(109,72,220,0.18);
+  font-weight: 800;
+  position: absolute; top: 20px; left: 22px;
+  pointer-events: none; user-select: none;
+}
+.lh-quote-text {
+  position: relative; z-index: 1;
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(14px, 2.5vw, 17px);
+  font-weight: 700;
+  line-height: 1.65;
+  color: var(--text);
+  letter-spacing: -0.3px;
+  padding-left: 10px;
+  border-left: 3px solid var(--accent);
+  margin-bottom: 14px;
+}
+.lh-quote-text em {
+  font-style: normal;
+  background: linear-gradient(135deg, var(--accent), var(--cyan));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.lh-quote-author {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px; letter-spacing: 1.5px;
+  color: var(--text3); text-transform: uppercase;
+}
+
+/* Semangat chips */
+.lh-semangat-row {
+  position: relative; z-index: 1;
+  display: flex; gap: 8px; flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.lh-chip {
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(255,255,255,0.8);
+  border: 1px solid rgba(109,72,220,0.12);
+  border-radius: 100px;
+  padding: 8px 14px;
+  font-size: 12.5px; font-weight: 600;
+  color: var(--text2);
+  box-shadow: 0 1px 6px rgba(109,72,220,0.07);
+  transition: all 0.2s;
+  animation: chipIn 0.5s ease both;
+}
+.lh-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(109,72,220,0.13);
+  border-color: rgba(109,72,220,0.22);
+  color: var(--accent);
+}
+@keyframes chipIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.lh-chip:nth-child(1) { animation-delay: 0.05s; }
+.lh-chip:nth-child(2) { animation-delay: 0.10s; }
+.lh-chip:nth-child(3) { animation-delay: 0.15s; }
+.lh-chip:nth-child(4) { animation-delay: 0.20s; }
+.lh-chip:nth-child(5) { animation-delay: 0.25s; }
+
+/* Content overview cards */
+.lh-cards {
+  position: relative; z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+  margin-bottom: 48px;
+}
+.lh-card {
+  background: rgba(255,255,255,0.82);
+  border: 1px solid rgba(109,72,220,0.10);
+  border-radius: 16px;
+  padding: 20px;
+  transition: all 0.25s;
+  box-shadow: 0 2px 10px rgba(109,72,220,0.06);
+  cursor: default;
+}
+.lh-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(109,72,220,0.14);
+  border-color: rgba(109,72,220,0.2);
+}
+.lh-card-icon {
+  font-size: 26px; margin-bottom: 12px;
+  display: block;
+}
+.lh-card-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 14px;
+  color: var(--text); letter-spacing: -0.3px;
+  margin-bottom: 6px;
+}
+.lh-card-desc {
+  font-size: 12px; line-height: 1.7;
+  color: var(--text2);
+}
+.lh-card-pill {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px; letter-spacing: 0.5px;
+  padding: 3px 9px; border-radius: 100px;
+  font-weight: 600;
+}
+.lh-card-pill.purple { background: rgba(109,72,220,0.09); color: var(--accent); border: 1px solid rgba(109,72,220,0.16); }
+.lh-card-pill.blue   { background: rgba(14,165,233,0.09);  color: var(--cyan);   border: 1px solid rgba(14,165,233,0.16); }
+.lh-card-pill.green  { background: rgba(5,150,105,0.09);   color: var(--green);  border: 1px solid rgba(5,150,105,0.16); }
+.lh-card-pill.orange { background: rgba(234,88,12,0.09);   color: var(--orange); border: 1px solid rgba(234,88,12,0.16); }
+
+/* CTA button */
+.lh-cta {
+  position: relative; z-index: 1;
+  display: flex; align-items: center; gap: 10px;
+  width: fit-content;
+  background: linear-gradient(135deg, var(--accent) 0%, #8b5cf6 100%);
+  color: #fff;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700; font-size: 14px;
+  padding: 14px 28px;
+  border-radius: 100px;
+  border: none; cursor: pointer;
+  box-shadow: 0 4px 20px rgba(109,72,220,0.35);
+  transition: all 0.25s;
+  letter-spacing: -0.3px;
+  margin-bottom: 56px;
+}
+.lh-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 36px rgba(109,72,220,0.45);
+}
+.lh-cta-arrow {
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+.lh-cta:hover .lh-cta-arrow { transform: translateX(4px); }
+
+/* Divider between landing and career content */
+.lh-divider {
+  position: relative; z-index: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(109,72,220,0.2), transparent);
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .landing-hero { padding: 36px 16px 0; }
+  .lh-cards { grid-template-columns: 1fr 1fr; }
+  .lh-stats { gap: 8px; }
+  .lh-stat { padding: 10px 14px; }
+}
+@media (max-width: 380px) {
+  .lh-cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-glow" aria-hidden="true"></div>
+
+<!-- ═══ TOP NAV ═══ -->
+<nav class="topnav">
+  <a class="nav-brand" href="javascript:void(0)">
+    <div class="nav-logo">🎓</div>
+    <span class="nav-title">Akademi<span>Karir</span>.id</span>
+  </a>
+
+  <!-- Desktop nav in topnav -->
+  <div class="nav-center">
+    <div class="nav-pill" id="desktopNavPill">
+      <button class="nav-pill-btn active" onclick="showCareer('data-analyst',this)">📊 Data Analyst</button>
+      <button class="nav-pill-btn" onclick="showCareer('ai-ml',this)">🤖 AI/ML</button>
+      <button class="nav-pill-btn" onclick="showCareer('fullstack',this)">💻 Full Stack</button>
+      <button class="nav-pill-btn" onclick="showCareer('uiux',this)">🎨 UI/UX</button>
+      <button class="nav-pill-btn" onclick="showCareer('cybersec',this)">🔐 Cybersec</button>
+      <button class="nav-pill-btn" onclick="showCareer('digmkt',this)">📱 Dig. Marketing</button>
+      <button class="nav-pill-btn" onclick="showCareer('cloud',this)">☁️ Cloud</button>
+      <button class="nav-pill-btn" onclick="showCareer('bizdev',this)">💼 BizDev</button>
+      <button class="nav-pill-btn" onclick="showCareer('content',this)">🎬 Content</button>
+      <button class="nav-pill-btn" onclick="showCareer('finance',this)">💰 Finance</button>
+    </div>
+  </div>
+
+  <div class="nav-right">
+    <span class="live-badge"><span class="live-dot"></span>2026</span>
+    <span class="progress-badge" id="globalProgress">0 / 10 dikunjungi</span>
+  </div>
+</nav>
+
+<!-- ═══ KARIR NAV (mobile-friendly horizontal tabs) ═══ -->
+<div class="karir-nav">
+  <button class="karir-btn active" onclick="showCareer('data-analyst',this)">
+    <span class="kb-emoji">📊</span> Data Analyst <span class="kb-badge hot">HOT</span>
+  </button>
+  <button class="karir-btn" onclick="showCareer('ai-ml',this)">
+    <span class="kb-emoji">🤖</span> AI/ML <span class="kb-badge new">NEW</span>
+  </button>
+  <button class="karir-btn" onclick="showCareer('fullstack',this)">
+    <span class="kb-emoji">💻</span> Full Stack <span class="kb-badge hot">HOT</span>
+  </button>
+  <button class="karir-btn" onclick="showCareer('uiux',this)">
+    <span class="kb-emoji">🎨</span> UI/UX
+  </button>
+  <button class="karir-btn" onclick="showCareer('cybersec',this)">
+    <span class="kb-emoji">🔐</span> Cybersecurity <span class="kb-badge hot">HOT</span>
+  </button>
+  <button class="karir-btn" onclick="showCareer('digmkt',this)">
+    <span class="kb-emoji">📱</span> Dig. Marketing
+  </button>
+  <button class="karir-btn" onclick="showCareer('cloud',this)">
+    <span class="kb-emoji">☁️</span> Cloud/DevOps <span class="kb-badge new">NEW</span>
+  </button>
+  <button class="karir-btn" onclick="showCareer('bizdev',this)">
+    <span class="kb-emoji">💼</span> BizDev
+  </button>
+  <button class="karir-btn" onclick="showCareer('content',this)">
+    <span class="kb-emoji">🎬</span> Content
+  </button>
+  <button class="karir-btn" onclick="showCareer('finance',this)">
+    <span class="kb-emoji">💰</span> Finance
+  </button>
+</div>
+
+<!-- ═══ LANDING HERO ═══ -->
+<section class="landing-hero visible" id="landingHero">
+  <div class="lh-blob lh-blob-1"></div>
+  <div class="lh-blob lh-blob-2"></div>
+
+  <!-- Tag -->
+  <div class="lh-tag">
+    <span class="lh-tag-dot"></span>
+    Platform #1 Panduan Karir Teknologi Indonesia · Update 2026
+  </div>
+
+  <!-- Headline -->
+  <h1 class="lh-headline">
+    Mulai Karir Impianmu<br>
+    dari <span class="grad">Nol, Sekarang.</span>
+  </h1>
+
+  <!-- Sub -->
+  <p class="lh-sub">
+    Kamu tidak harus punya latar belakang IT. Yang kamu butuhkan hanya <strong>tekad dan panduan yang tepat.</strong>
+    Di sini ada <strong>10+ jalur karir</strong> lengkap dengan roadmap, tools, sumber belajar gratis, dan estimasi gaji nyata — semua dalam satu tempat.
+  </p>
+
+  <!-- Stats strip -->
+  <div class="lh-stats">
+    <div class="lh-stat">
+      <div class="lh-stat-icon purple">💼</div>
+      <div>
+        <div class="lh-stat-num">10+</div>
+        <div class="lh-stat-label">Jalur Karir</div>
+      </div>
+    </div>
+    <div class="lh-stat">
+      <div class="lh-stat-icon blue">🛠</div>
+      <div>
+        <div class="lh-stat-num">50+</div>
+        <div class="lh-stat-label">Tools & Platform</div>
+      </div>
+    </div>
+    <div class="lh-stat">
+      <div class="lh-stat-icon green">📚</div>
+      <div>
+        <div class="lh-stat-num">100%</div>
+        <div class="lh-stat-label">Link Gratis</div>
+      </div>
+    </div>
+    <div class="lh-stat">
+      <div class="lh-stat-icon orange">🚀</div>
+      <div>
+        <div class="lh-stat-num">Rp 35Jt</div>
+        <div class="lh-stat-label">Gaji Tertinggi / Bln</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Motivational quote -->
+  <div class="lh-quote">
+    <div class="lh-quote-mark">"</div>
+    <p class="lh-quote-text">
+      Kamu tidak perlu menunggu sempurna untuk memulai.<br>
+      Setiap expert dulunya adalah <em>pemula yang tidak menyerah.</em><br>
+      Satu langkah kecil hari ini lebih berharga dari seribu rencana yang tidak pernah dimulai.
+    </p>
+    <div class="lh-quote-author">— Untuk kamu yang sedang berjuang membangun masa depan 🔥</div>
+  </div>
+
+  <!-- Semangat chips -->
+  <div class="lh-semangat-row">
+    <span class="lh-chip">✨ Tidak ada yang terlambat untuk belajar</span>
+    <span class="lh-chip">💪 Konsistensi mengalahkan bakat</span>
+    <span class="lh-chip">🎯 Pilih satu jalur, kuasai sepenuhnya</span>
+    <span class="lh-chip">🆓 Semua sumber belajar bisa diakses gratis</span>
+    <span class="lh-chip">🌟 Kamu lebih mampu dari yang kamu kira</span>
+  </div>
+
+  <!-- Content overview cards -->
+  <h2 style="font-family:'Sora',sans-serif;font-weight:700;font-size:16px;letter-spacing:-0.4px;color:var(--text2);margin-bottom:14px;position:relative;z-index:1;">
+    Apa yang bisa kamu temukan di sini?
+  </h2>
+  <div class="lh-cards">
+    <div class="lh-card">
+      <span class="lh-card-icon">🗺</span>
+      <div class="lh-card-title">Roadmap Belajar</div>
+      <div class="lh-card-desc">Panduan step-by-step dari nol sampai siap kerja, lengkap dengan estimasi waktu per fase.</div>
+      <span class="lh-card-pill purple">Per jalur karir</span>
+    </div>
+    <div class="lh-card">
+      <span class="lh-card-icon">🛠</span>
+      <div class="lh-card-title">Tools & Skill</div>
+      <div class="lh-card-desc">Daftar tools wajib tiap profesi — dari Python, Figma, SQL, hingga Google Analytics dan AWS.</div>
+      <span class="lh-card-pill blue">50+ tools</span>
+    </div>
+    <div class="lh-card">
+      <span class="lh-card-icon">📚</span>
+      <div class="lh-card-title">Sumber Belajar Gratis</div>
+      <div class="lh-card-desc">Kursus, video, dan platform terpilih — Kaggle, Coursera, freeCodeCamp, dan banyak lagi.</div>
+      <span class="lh-card-pill green">Semua gratis</span>
+    </div>
+    <div class="lh-card">
+      <span class="lh-card-icon">💰</span>
+      <div class="lh-card-title">Info Gaji & Karir</div>
+      <div class="lh-card-desc">Data gaji entry-level hingga senior berdasarkan riset industri Indonesia terbaru 2025–2026.</div>
+      <span class="lh-card-pill orange">Data real 2026</span>
+    </div>
+    <div class="lh-card">
+      <span class="lh-card-icon">✅</span>
+      <div class="lh-card-title">Progress Tracker</div>
+      <div class="lh-card-desc">Centang task belajarmu dan pantau progres dari 0% hingga siap melamar kerja pertamamu.</div>
+      <span class="lh-card-pill purple">Interaktif</span>
+    </div>
+    <div class="lh-card">
+      <span class="lh-card-icon">🧠</span>
+      <div class="lh-card-title">Mini Quiz</div>
+      <div class="lh-card-desc">Uji pemahamanmu dengan kuis singkat di setiap jalur karir — cocok untuk mengukur kesiapanmu.</div>
+      <span class="lh-card-pill blue">Setiap karir</span>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <button class="lh-cta" onclick="document.getElementById('landingHero').style.display='none'; document.querySelector('.career-panel.active').scrollIntoView({behavior:'smooth'});">
+    Mulai Jelajahi Karir
+    <span class="lh-cta-arrow">→</span>
+  </button>
+
+  <div class="lh-divider"></div>
+</section>
+
+<!-- ═══ TWO-COLUMN LAYOUT ═══ -->
+<div class="page-wrapper">
+
+<!-- ═══ MAIN ═══ -->
+<main class="main" style="position:relative;z-index:1;">
+
+<!-- ════════════════════════════════════════
+     PANEL 1: DATA ANALYST
+════════════════════════════════════════ -->
+<div class="career-panel active" id="panel-data-analyst">
+  <div class="panel-hero">
+    <div class="hero-top">
+      <div class="hero-emoji">📊</div>
+      <div class="hero-info">
+        <div class="hero-cat">Teknologi &amp; Data</div>
+        <h1 class="hero-title">Data Analyst</h1>
+        <p class="hero-subtitle">Profesi yang mengubah angka mentah menjadi keputusan bisnis bernilai miliaran rupiah — dibutuhkan di setiap industri dari e-commerce hingga kesehatan.</p>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 8 Jt</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 20 Jt+</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">8–12 Bln</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Kesulitan</div><div class="stat-chip-val orange">⭐⭐⭐</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Tren</div><div class="stat-chip-val green">🔥 Sangat Tinggi</div></div>
+    </div>
+  </div>
+
+  <div class="progress-bar-wrap">
+    <div class="pb-top">
+      <span class="pb-label">Progress Tugasmu</span>
+      <span class="pb-pct" id="pct-data-analyst">0%</span>
+    </div>
+    <div class="pb-track"><div class="pb-fill" id="progress-data-analyst" style="width:0%"></div></div>
+  </div>
+
+  <div class="tabs-row">
+    <button class="tab-btn active" onclick="switchTab(this,'da-overview')">📖 Pengenalan</button>
+    <button class="tab-btn" onclick="switchTab(this,'da-roadmap')">🗺 Roadmap</button>
+    <button class="tab-btn" onclick="switchTab(this,'da-skills')">⚡ Skill</button>
+    <button class="tab-btn" onclick="switchTab(this,'da-resources')">🔗 Sumber Belajar</button>
+    <button class="tab-btn" onclick="switchTab(this,'da-salary')">💰 Gaji</button>
+    <button class="tab-btn" onclick="switchTab(this,'da-quiz')">🧩 Quiz</button>
+    <button class="tab-btn" onclick="switchTab(this,'da-glossary')">📚 Glosarium</button>
+  </div>
+
+  <!-- Pengenalan -->
+  <div class="tab-pane active" id="da-overview">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Apa itu</div>
+      <h2 class="sec-title">Data Analyst — Si Penerjemah Angka</h2>
+    </div>
+    <div class="sec-body">
+      <p>Setiap kali kamu belanja di Shopee dan muncul rekomendasi produk yang pas, atau Gojek memperkirakan waktu kedatangan driver dengan akurat — itu semua hasil kerja <strong>Data Analyst</strong>.</p>
+      <p>Data Analyst bertugas mengumpulkan, membersihkan, menganalisis, dan menyajikan data dalam bentuk yang bisa dipahami oleh tim bisnis — agar perusahaan bisa membuat keputusan berdasarkan fakta, bukan tebakan.</p>
+      <p>Di Indonesia, <em>setiap perusahaan yang punya data digital membutuhkan Data Analyst</em> — dari startup hingga BUMN, dari e-commerce hingga rumah sakit.</p>
+    </div>
+
+    <div class="divider"></div>
+    <h3 class="sec-title" style="margin-bottom:14px;">Tanggung Jawab Sehari-hari</h3>
+    <ul class="checklist">
+      <li>Mengambil dan membersihkan data dari berbagai sumber (database, Excel, API)</li>
+      <li>Membuat laporan dan dashboard yang mudah dipahami oleh non-teknis</li>
+      <li>Menganalisis tren penjualan, perilaku pengguna, atau performa kampanye</li>
+      <li>Memberikan rekomendasi berbasis data kepada tim bisnis dan manajemen</li>
+      <li>Bekerja sama dengan tim produk, marketing, dan engineering</li>
+    </ul>
+
+    <div class="callout success" style="margin-top:24px;">
+      <div class="callout-label">💡 Industri yang Paling Banyak Rekrut</div>
+      E-Commerce (Tokopedia, Shopee), Fintech (GoPay, OVO), Perbankan (BCA, Mandiri), Healthcare, Media Digital, dan hampir semua startup teknologi.
+    </div>
+  </div>
+
+  <!-- Roadmap -->
+  <div class="tab-pane" id="da-roadmap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Panduan Belajar</div>
+      <h2 class="sec-title">Roadmap 12 Bulan Menjadi Data Analyst</h2>
+    </div>
+    <div class="steps">
+      <div class="step-item">
+        <div class="step-left"><div class="step-num current">1</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 1 · Bulan 1–2</div>
+          <div class="step-title">Fondasi: Excel, Statistik &amp; SQL Dasar</div>
+          <div class="step-desc">Sebelum belajar Python atau Tableau, kuasai dulu fundamental. Excel adalah tool yang dipakai 90% analis setiap hari, dan SQL adalah bahasa wajib untuk mengambil data dari database.</div>
+          <div class="step-dur">⏱ 8 minggu · 1–2 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Excel: pivot table, VLOOKUP, IF, grafik dasar</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Statistik: mean, median, modus, standar deviasi, korelasi</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>SQL: SELECT, WHERE, JOIN, GROUP BY, ORDER BY</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Selesaikan kursus "Intro to SQL" di Kaggle (gratis)</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.kaggle.com/learn/intro-to-sql" target="_blank" class="step-link free">🗃 Kaggle SQL — Gratis</a>
+            <a href="https://sqlzoo.net" target="_blank" class="step-link free">📘 SQLZoo — Latihan Interaktif</a>
+            <a href="https://www.khanacademy.org/math/statistics-probability" target="_blank" class="step-link free">📐 Khan Academy Statistik</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">2</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 2 · Bulan 2–4</div>
+          <div class="step-title">Python untuk Analisis Data (Pandas &amp; NumPy)</div>
+          <div class="step-desc">Python dengan library Pandas adalah standar industri untuk manipulasi data yang lebih kompleks. Google Colab gratis dan tidak perlu install apapun.</div>
+          <div class="step-dur">⏱ 8 minggu · 2 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Python dasar: variabel, loop, function, list, dictionary</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Pandas: DataFrame, filtering, groupby, merge, cleaning</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>NumPy: array, operasi matematika, random</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Proyek: analisis dataset real dari Kaggle</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.kaggle.com/learn/pandas" target="_blank" class="step-link free">🐼 Kaggle Pandas — Gratis</a>
+            <a href="https://colab.research.google.com" target="_blank" class="step-link free">☁ Google Colab — Python di Browser</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">3</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 3 · Bulan 4–6</div>
+          <div class="step-title">Visualisasi Data (Matplotlib, Seaborn, Tableau)</div>
+          <div class="step-desc">Data yang bagus tapi tidak bisa dikomunikasikan dengan visual yang jelas adalah data yang sia-sia. Kuasai minimal satu tool visualisasi.</div>
+          <div class="step-dur">⏱ 8 minggu · 1.5 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Matplotlib dan Seaborn: chart, heatmap, scatter plot</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Tableau Public (gratis): dashboard interaktif</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Prinsip visualisasi: kapan pakai bar chart vs pie chart</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Buat dashboard pertama dan publish ke Tableau Public</div>
+          </div>
+          <div class="step-links">
+            <a href="https://public.tableau.com" target="_blank" class="step-link free">📊 Tableau Public — Gratis</a>
+            <a href="https://www.kaggle.com/learn/data-visualization" target="_blank" class="step-link free">📈 Kaggle Data Viz — Gratis</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">4</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 4 · Bulan 6–8</div>
+          <div class="step-title">SQL Lanjut &amp; Database</div>
+          <div class="step-dur">⏱ 8 minggu · 2 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>SQL mahir: window function, CTE, subquery, optimasi query</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Google BigQuery: SQL untuk data skala besar</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Analisis end-to-end: ambil data SQL → proses Python → visual Tableau</div>
+          </div>
+          <div class="step-links">
+            <a href="https://mode.com/sql-tutorial/introduction-to-sql/" target="_blank" class="step-link free">🔥 Mode SQL Tutorial — Gratis</a>
+            <a href="https://cloud.google.com/bigquery/docs/sandbox" target="_blank" class="step-link free">☁ BigQuery Sandbox — Gratis</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">5</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 5 · Bulan 8–10</div>
+          <div class="step-title">Portofolio &amp; Proyek Nyata</div>
+          <div class="step-dur">⏱ 8 minggu</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Project 1: Analisis penjualan e-commerce dengan Excel dan SQL</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Project 2: Dashboard performa bisnis dengan Tableau</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Project 3: Analisis sentimen review produk dengan Python</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Tulis artikel di Medium tentang hasil analisis datamu</div>
+          </div>
+          <div class="step-links">
+            <a href="https://github.com" target="_blank" class="step-link free">🐙 GitHub — Portfolio Gratis</a>
+            <a href="https://www.kaggle.com/datasets" target="_blank" class="step-link free">📦 Kaggle Datasets</a>
+            <a href="https://medium.com" target="_blank" class="step-link free">✍ Medium — Blog Portfolio</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">6</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 6 · Bulan 10–12</div>
+          <div class="step-title">Sertifikasi &amp; Siap Kerja</div>
+          <div class="step-dur">⏱ 8 minggu persiapan ujian</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Pilih sertifikasi: Google Data Analytics ATAU IBM Data Analyst</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Update LinkedIn dengan semua project dan sertifikasi</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Ikuti komunitas Data Analyst Indonesia di LinkedIn &amp; Telegram</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'data-analyst')"></div>Mulai apply: Glints, Jobstreet, LinkedIn Jobs</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" class="step-link">🎓 Google Data Analytics Cert</a>
+            <a href="https://glints.com" target="_blank" class="step-link free">💼 Glints — Lowongan Kerja</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="callout success" style="margin-top:24px;">
+      <div class="callout-label">✅ Tips Praktisi</div>
+      Konsistensi mengalahkan intensitas. Lebih baik belajar 1 jam setiap hari selama 6 bulan daripada marathon 10 jam lalu berhenti seminggu. Gunakan teknik Pomodoro: 25 menit fokus, 5 menit istirahat.
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="tab-pane" id="da-skills">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Tools &amp; Teknologi</div>
+      <h2 class="sec-title">Skill yang Harus Dikuasai</h2>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card"><div class="sc-icon">🗃</div><div class="sc-name">SQL</div><div class="sc-level">WAJIB — Paling Dicari</div><div class="sc-bar"><div class="sc-fill" style="width:95%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🐍</div><div class="sc-name">Python (Pandas)</div><div class="sc-level">WAJIB — Standar Industri</div><div class="sc-bar"><div class="sc-fill" style="width:90%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">📊</div><div class="sc-name">Excel / Sheets</div><div class="sc-level">WAJIB — Dipakai Setiap Hari</div><div class="sc-bar"><div class="sc-fill" style="width:85%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">📈</div><div class="sc-name">Tableau / Power BI</div><div class="sc-level">SANGAT DIREKOMENDASIKAN</div><div class="sc-bar"><div class="sc-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">📐</div><div class="sc-name">Statistik Dasar</div><div class="sc-level">WAJIB — Fondasi Analisis</div><div class="sc-bar"><div class="sc-fill" style="width:75%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🗣</div><div class="sc-name">Komunikasi Data</div><div class="sc-level">SANGAT PENTING</div><div class="sc-bar"><div class="sc-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">☁</div><div class="sc-name">Google BigQuery</div><div class="sc-level">BONUS — Nilai Plus</div><div class="sc-bar"><div class="sc-fill" style="width:50%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🐙</div><div class="sc-name">Git &amp; GitHub</div><div class="sc-level">DIREKOMENDASIKAN</div><div class="sc-bar"><div class="sc-fill" style="width:60%"></div></div></div>
+    </div>
+    <div class="callout" style="margin-top:24px;">
+      <div class="callout-label">🎯 Urutan Prioritas</div>
+      Mulai dari SQL dan Python — itu tiket masuk ke industri. Jangan coba kuasai semuanya sekaligus. Fokus satu per satu, lakukan satu proyek nyata dengan setiap tool sebelum lanjut.
+    </div>
+  </div>
+
+  <!-- Resources -->
+  <div class="tab-pane" id="da-resources">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Sumber Belajar Lengkap</div>
+      <h2 class="sec-title">Semua Link Belajar Data Analyst</h2>
+    </div>
+    <h3 style="font-size:13px;color:var(--text2);margin-bottom:12px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;">🆓 PLATFORM GRATIS</h3>
+    <div class="table-wrap" style="margin-bottom:24px;">
+      <table class="res-table">
+        <tr><th>Platform</th><th>Konten</th><th>Bahasa</th><th>Status</th></tr>
+        <tr><td><a href="https://www.kaggle.com/learn" target="_blank">Kaggle Learn</a></td><td>Python, Pandas, SQL, ML — kursus singkat + sertifikat</td><td>Inggris</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://sqlzoo.net" target="_blank">SQLZoo</a></td><td>Latihan SQL interaktif dari dasar hingga mahir</td><td>Inggris</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://www.khanacademy.org/math/statistics-probability" target="_blank">Khan Academy</a></td><td>Statistik lengkap dengan video animasi</td><td>Ada Indonesia</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://public.tableau.com/en-us/s/resources" target="_blank">Tableau Public</a></td><td>Tutorial resmi Tableau gratis selamanya</td><td>Inggris</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://colab.research.google.com" target="_blank">Google Colab</a></td><td>Python di browser — tidak perlu install apapun</td><td>Inggris</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://www.dicoding.com/academies/86" target="_blank">Dicoding Indonesia</a></td><td>Python dan Data Science dalam Bahasa Indonesia</td><td>🇮🇩 Indonesia</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+      </table>
+    </div>
+    <h3 style="font-size:13px;color:var(--text2);margin-bottom:12px;font-family:'JetBrains Mono',monospace;letter-spacing:1px;">🎓 KURSUS BERBAYAR (SEPADAN!)</h3>
+    <div class="table-wrap">
+      <table class="res-table">
+        <tr><th>Platform</th><th>Konten</th><th>Harga</th><th>Nilai</th></tr>
+        <tr><td><a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank">Google Data Analytics</a></td><td>Sertifikat profesional Google — diakui HRD Indonesia</td><td>~Rp 500rb/bln</td><td><span class="tag tag-cert">SERTIFIKAT</span></td></tr>
+        <tr><td><a href="https://www.udemy.com/course/the-data-analyst-course-complete-data-analyst-bootcamp" target="_blank">Udemy — Data Analyst</a></td><td>Bootcamp lengkap Excel, SQL, Python, Tableau</td><td>~Rp 100rb (diskon)</td><td><span class="tag tag-paid">SEUMUR HIDUP</span></td></tr>
+        <tr><td><a href="https://www.datacamp.com" target="_blank">DataCamp</a></td><td>Platform khusus data science, sangat terstruktur</td><td>~Rp 250rb/bln</td><td><span class="tag tag-cert">SERTIFIKAT</span></td></tr>
+      </table>
+    </div>
+    <div class="callout success" style="margin-top:20px;">
+      <div class="callout-label">📌 Jalur Tercepat (Gratis)</div>
+      Bulan 1: Khan Academy Statistik → Bulan 2–3: SQLZoo → Bulan 3–5: Kaggle Python + Pandas → Bulan 5–7: Tableau Public → Bulan 7–12: Project + Google Data Analytics Certificate
+    </div>
+  </div>
+
+  <!-- Salary -->
+  <div class="tab-pane" id="da-salary">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Prospek Gaji</div>
+      <h2 class="sec-title">Gaji Data Analyst di Indonesia (2026)</h2>
+    </div>
+    <div class="salary-wrap">
+      <div class="salary-row"><div class="sr-label">Junior (0–2 thn)</div><div class="sr-track"><div class="sr-fill" style="width:35%"></div></div><div class="sr-val">Rp 8–12 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Mid (2–4 thn)</div><div class="sr-track"><div class="sr-fill" style="width:60%"></div></div><div class="sr-val">Rp 12–18 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Senior (4+ thn)</div><div class="sr-track"><div class="sr-fill" style="width:80%"></div></div><div class="sr-val">Rp 18–25 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Lead / Manager</div><div class="sr-track"><div class="sr-fill" style="width:95%"></div></div><div class="sr-val">Rp 25–40 Jt</div></div>
+    </div>
+    <div class="callout info" style="margin-top:20px;">
+      <div class="callout-label">📊 Jalur Karir</div>
+      Data Analyst → Senior Data Analyst → Lead Analyst / Data Scientist → Head of Data → Chief Data Officer (CDO).
+    </div>
+    <div class="divider"></div>
+    <h3 class="sec-title" style="margin-bottom:14px;">Pertanyaan Interview Paling Sering</h3>
+    <div class="interview-list">
+      <div class="interview-q"><strong>SQL</strong>"Tulis query untuk mencari 5 produk terlaris bulan lalu dari tabel orders"</div>
+      <div class="interview-q"><strong>Statistik</strong>"Apa bedanya mean dan median? Kapan lebih baik pakai median?"</div>
+      <div class="interview-q"><strong>Studi Kasus</strong>"Penjualan turun 20% bulan ini — bagaimana kamu menginvestigasinya?"</div>
+      <div class="interview-q"><strong>Tools</strong>"Jelaskan cara kamu membersihkan data yang kotor dan tidak lengkap"</div>
+      <div class="interview-q"><strong>Komunikasi</strong>"Bagaimana cara kamu menjelaskan hasil analisis kepada orang non-teknis?"</div>
+    </div>
+  </div>
+
+  <!-- Quiz -->
+  <div class="tab-pane" id="da-quiz">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Tes Dirimu</div>
+      <h2 class="sec-title">Apakah Data Analyst Cocok Untukmu?</h2>
+    </div>
+    <p class="sec-body" style="margin-bottom:20px;">Jawab 5 pertanyaan berikut untuk mengetahui kesiapan dan kecocokanmu dengan karir ini.</p>
+    <div class="quiz-wrap">
+      <div class="quiz-q" id="q-da-text">Pertanyaan 1/5: Seorang manajer memberimu file Excel berisi 10.000 baris data penjualan yang berantakan. Apa langkah PERTAMA yang kamu lakukan?</div>
+      <div class="quiz-opts" id="q-da-opts">
+        <div class="quiz-opt" onclick="answerQuiz('da',0,1)">A. Langsung buat grafik dari data tersebut</div>
+        <div class="quiz-opt" onclick="answerQuiz('da',1,1)">B. Periksa dulu: apakah ada data kosong, duplikat, atau salah format</div>
+        <div class="quiz-opt" onclick="answerQuiz('da',2,1)">C. Hapus semua baris yang tidak lengkap</div>
+        <div class="quiz-opt" onclick="answerQuiz('da',3,1)">D. Minta data baru dari tim IT</div>
+      </div>
+      <div class="quiz-result" id="q-da-result"></div>
+      <button class="quiz-next" id="q-da-next" onclick="nextQuizDA()">Pertanyaan Berikutnya →</button>
+    </div>
+  </div>
+
+  <!-- Glosarium -->
+  <div class="tab-pane" id="da-glossary">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Kamus Istilah</div>
+      <h2 class="sec-title">Glosarium Data Analyst</h2>
+    </div>
+    <div class="gloss-grid">
+      <div class="gloss-card"><div class="gloss-term">Dataset</div><div class="gloss-def">Kumpulan data terorganisir dalam baris dan kolom, seperti tabel Excel berisi ribuan data transaksi.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Query</div><div class="gloss-def">Perintah ke database untuk mengambil atau memanipulasi data tertentu. Ditulis dalam bahasa SQL.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Dashboard</div><div class="gloss-def">Tampilan visual yang merangkum berbagai data penting dalam satu layar untuk monitoring bisnis.</div></div>
+      <div class="gloss-card"><div class="gloss-term">KPI</div><div class="gloss-def">Key Performance Indicator — ukuran keberhasilan bisnis. Contoh: "target penjualan Rp 100 juta per bulan".</div></div>
+      <div class="gloss-card"><div class="gloss-term">ETL</div><div class="gloss-def">Extract, Transform, Load — mengambil data dari berbagai sumber, membersihkan, lalu simpan ke database.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Data Cleaning</div><div class="gloss-def">Proses membersihkan data kotor: mengisi nilai kosong, hapus duplikat, perbaiki format yang salah.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Insight</div><div class="gloss-def">Temuan bermakna dari analisis data yang bisa dijadikan dasar keputusan bisnis. Insight yang baik = actionable!</div></div>
+      <div class="gloss-card"><div class="gloss-term">Outlier</div><div class="gloss-def">Data yang nilainya sangat berbeda dari data lainnya — bisa jadi anomali, kesalahan input, atau penemuan penting.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Correlation</div><div class="gloss-def">Hubungan antara dua variabel. Ingat: korelasi tidak selalu berarti sebab-akibat! (Correlation ≠ Causation)</div></div>
+      <div class="gloss-card"><div class="gloss-term">A/B Testing</div><div class="gloss-def">Eksperimen membandingkan dua versi untuk mengetahui mana yang lebih efektif berdasarkan data nyata.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Pivot Table</div><div class="gloss-def">Fitur Excel/Sheets yang merangkum dan menganalisis data besar dengan cepat tanpa coding.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Data Warehouse</div><div class="gloss-def">Tempat penyimpanan data besar yang sudah terstruktur dan siap dianalisis. Contoh: Google BigQuery.</div></div>
+    </div>
+  </div>
+</div><!-- /panel-data-analyst -->
+
+
+<!-- ════════════════════════════════════════
+     PANEL 2: AI/ML ENGINEER
+════════════════════════════════════════ -->
+<div class="career-panel" id="panel-ai-ml">
+  <div class="panel-hero">
+    <div class="hero-top">
+      <div class="hero-emoji">🤖</div>
+      <div class="hero-info">
+        <div class="hero-cat">Teknologi &amp; Inovasi</div>
+        <h1 class="hero-title">AI / ML Engineer</h1>
+        <p class="hero-subtitle">Profesi masa depan yang membangun "otak" di balik semua teknologi cerdas — dari rekomendasi Spotify hingga diagnosa medis otomatis.</p>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 15 Jt</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 30 Jt+</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">12–18 Bln</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Kesulitan</div><div class="stat-chip-val orange">⭐⭐⭐⭐⭐</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Tren</div><div class="stat-chip-val green">🚀 Meledak</div></div>
+    </div>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-ai-ml">0%</span></div>
+    <div class="pb-track"><div class="pb-fill" id="progress-ai-ml" style="width:0%"></div></div>
+  </div>
+  <div class="tabs-row">
+    <button class="tab-btn active" onclick="switchTab(this,'aiml-overview')">📖 Pengenalan</button>
+    <button class="tab-btn" onclick="switchTab(this,'aiml-roadmap')">🗺 Roadmap</button>
+    <button class="tab-btn" onclick="switchTab(this,'aiml-skills')">⚡ Skill</button>
+    <button class="tab-btn" onclick="switchTab(this,'aiml-resources')">🔗 Sumber Belajar</button>
+    <button class="tab-btn" onclick="switchTab(this,'aiml-salary')">💰 Gaji</button>
+    <button class="tab-btn" onclick="switchTab(this,'aiml-glossary')">📚 Glosarium</button>
+  </div>
+  <div class="tab-pane active" id="aiml-overview">
+    <div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">AI/ML Engineer — Pembangun Kecerdasan Buatan</h2></div>
+    <div class="sec-body">
+      <p><strong>Machine Learning Engineer</strong> membangun sistem yang bisa "belajar" dari data tanpa diprogram secara eksplisit. Mereka yang membuat model rekomendasi Netflix, filter spam email, atau sistem deteksi penipuan kartu kredit.</p>
+      <p><strong>AI Engineer</strong> (lebih modern) berfokus pada membangun aplikasi berbasis Large Language Model (LLM) seperti ChatGPT — mulai dari chatbot, sistem RAG, hingga agen AI otomatis.</p>
+    </div>
+    <ul class="checklist" style="margin-top:16px;">
+      <li>Membangun dan melatih model machine learning untuk klasifikasi, prediksi, rekomendasi</li>
+      <li>Fine-tuning LLM (GPT, Llama, Gemini) untuk kebutuhan spesifik bisnis</li>
+      <li>Membuat pipeline data untuk training dan inference model</li>
+      <li>Deploy model ke production dengan MLOps</li>
+      <li>Evaluasi performa model dan iterasi peningkatan</li>
+    </ul>
+    <div class="callout info" style="margin-top:20px;">
+      <div class="callout-label">⚠️ Prasyarat Penting</div>
+      AI/ML adalah jalur yang membutuhkan dasar yang kuat. Pastikan sudah menguasai Python dan matematika dasar (aljabar linear, kalkulus, statistik) sebelum mulai belajar ML.
+    </div>
+  </div>
+  <div class="tab-pane" id="aiml-roadmap">
+    <div class="sec-head"><div class="sec-eyebrow">Panduan Belajar</div><h2 class="sec-title">Roadmap 18 Bulan Menjadi AI/ML Engineer</h2></div>
+    <div class="steps">
+      <div class="step-item">
+        <div class="step-left"><div class="step-num current">1</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 1 · Bulan 1–3</div>
+          <div class="step-title">Python Mahir + Matematika ML</div>
+          <div class="step-dur">⏱ 12 minggu · 2 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Python mahir: OOP, decorator, generator, comprehension</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>NumPy dan Pandas mahir untuk manipulasi data</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Matematika: aljabar linear (vektor, matriks), kalkulus (turunan, gradient)</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Statistik: probabilitas, distribusi, Bayes theorem</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.kaggle.com/learn/python" target="_blank" class="step-link free">🐍 Kaggle Python — Gratis</a>
+            <a href="https://www.3blue1brown.com/topics/linear-algebra" target="_blank" class="step-link free">🧮 3Blue1Brown — Aljabar Linear Visual</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">2</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 2 · Bulan 3–7</div>
+          <div class="step-title">Machine Learning Klasik (Scikit-Learn)</div>
+          <div class="step-dur">⏱ 16 minggu · 2.5 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Supervised learning: regresi, klasifikasi, decision tree, SVM</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Unsupervised: clustering (K-Means), dimensionality reduction (PCA)</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Evaluasi model: cross-validation, confusion matrix, ROC curve</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Selesaikan kursus Andrew Ng Machine Learning di Coursera</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.coursera.org/learn/machine-learning" target="_blank" class="step-link">🎓 Andrew Ng ML Course</a>
+            <a href="https://www.kaggle.com/learn/intro-to-machine-learning" target="_blank" class="step-link free">🤖 Kaggle ML — Gratis</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">3</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 3 · Bulan 7–12</div>
+          <div class="step-title">Deep Learning (TensorFlow / PyTorch)</div>
+          <div class="step-dur">⏱ 20 minggu · 2–3 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Neural network: perceptron, activation function, backpropagation</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>CNN untuk computer vision, RNN/LSTM untuk sequential data</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Transformer architecture — fondasi semua LLM modern</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Fine-tuning model pretrained (HuggingFace)</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.deeplearning.ai" target="_blank" class="step-link">🧠 DeepLearning.AI</a>
+            <a href="https://huggingface.co/learn" target="_blank" class="step-link free">🤗 HuggingFace — Gratis</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">4</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 4 · Bulan 12–18</div>
+          <div class="step-title">LLM &amp; AI Engineering Modern</div>
+          <div class="step-dur">⏱ Ongoing</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>LangChain / LlamaIndex: membangun aplikasi berbasis LLM</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>RAG (Retrieval Augmented Generation): chatbot dengan dokumen sendiri</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>MLOps: deploy model dengan FastAPI, Docker, dan cloud</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'ai-ml')"></div>Buat 3 project AI yang menarik untuk portfolio</div>
+          </div>
+          <div class="step-links">
+            <a href="https://python.langchain.com/docs/get_started/introduction" target="_blank" class="step-link free">🦜 LangChain Docs</a>
+            <a href="https://fastapi.tiangolo.com" target="_blank" class="step-link free">⚡ FastAPI — Deploy Model</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="tab-pane" id="aiml-skills">
+    <div class="sec-head"><div class="sec-eyebrow">Tools &amp; Teknologi</div><h2 class="sec-title">Skill yang Harus Dikuasai</h2></div>
+    <div class="skill-grid">
+      <div class="skill-card"><div class="sc-icon">🐍</div><div class="sc-name">Python Mahir</div><div class="sc-level">WAJIB MUTLAK</div><div class="sc-bar"><div class="sc-fill" style="width:100%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🧮</div><div class="sc-name">Matematika ML</div><div class="sc-level">WAJIB — Fondasi</div><div class="sc-bar"><div class="sc-fill" style="width:90%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🤖</div><div class="sc-name">Scikit-Learn</div><div class="sc-level">WAJIB — ML Klasik</div><div class="sc-bar"><div class="sc-fill" style="width:85%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🔥</div><div class="sc-name">PyTorch / TF</div><div class="sc-level">WAJIB — Deep Learning</div><div class="sc-bar"><div class="sc-fill" style="width:85%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🤗</div><div class="sc-name">HuggingFace</div><div class="sc-level">SANGAT PENTING</div><div class="sc-bar"><div class="sc-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🦜</div><div class="sc-name">LangChain / RAG</div><div class="sc-level">SANGAT DICARI 2024+</div><div class="sc-bar"><div class="sc-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🐋</div><div class="sc-name">Docker + MLOps</div><div class="sc-level">SANGAT DIREKOMENDASIKAN</div><div class="sc-bar"><div class="sc-fill" style="width:70%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">☁</div><div class="sc-name">Cloud (AWS/GCP)</div><div class="sc-level">NILAI PLUS</div><div class="sc-bar"><div class="sc-fill" style="width:60%"></div></div></div>
+    </div>
+  </div>
+  <div class="tab-pane" id="aiml-resources">
+    <div class="sec-head"><div class="sec-eyebrow">Sumber Belajar</div><h2 class="sec-title">Resource Terbaik AI/ML</h2></div>
+    <div class="table-wrap">
+      <table class="res-table">
+        <tr><th>Platform</th><th>Konten</th><th>Level</th><th>Biaya</th></tr>
+        <tr><td><a href="https://www.coursera.org/learn/machine-learning" target="_blank">Andrew Ng — ML Specialization</a></td><td>Kursus ML terbaik di dunia, standar emas industri</td><td>Pemula–Menengah</td><td><span class="tag tag-paid">Audit Gratis</span></td></tr>
+        <tr><td><a href="https://www.deeplearning.ai/courses/" target="_blank">DeepLearning.AI</a></td><td>Deep Learning, LLM, MLOps — semua ada</td><td>Menengah–Mahir</td><td><span class="tag tag-paid">Berbayar</span></td></tr>
+        <tr><td><a href="https://huggingface.co/learn" target="_blank">HuggingFace Learn</a></td><td>NLP dan LLM dari pelopor open-source AI</td><td>Menengah</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://www.fast.ai" target="_blank">Fast.ai</a></td><td>Deep learning dengan pendekatan top-down yang unik</td><td>Menengah</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://www.kaggle.com/learn" target="_blank">Kaggle Learn</a></td><td>ML, Deep Learning, Computer Vision, NLP</td><td>Semua Level</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://www.dicoding.com/academies/184" target="_blank">Dicoding ML Indonesia</a></td><td>Machine Learning dalam Bahasa Indonesia</td><td>Pemula</td><td><span class="tag tag-cert">Sertifikat</span></td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="tab-pane" id="aiml-salary">
+    <div class="sec-head"><div class="sec-eyebrow">Prospek Gaji</div><h2 class="sec-title">Gaji AI/ML Engineer di Indonesia (2026)</h2></div>
+    <div class="salary-wrap">
+      <div class="salary-row"><div class="sr-label">Junior (0–2 thn)</div><div class="sr-track"><div class="sr-fill" style="width:42%"></div></div><div class="sr-val">Rp 15–20 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Mid (2–4 thn)</div><div class="sr-track"><div class="sr-fill" style="width:68%"></div></div><div class="sr-val">Rp 20–28 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Senior (4+ thn)</div><div class="sr-track"><div class="sr-fill" style="width:88%"></div></div><div class="sr-val">Rp 28–40 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Principal / Lead</div><div class="sr-track"><div class="sr-fill" style="width:100%"></div></div><div class="sr-val">Rp 45–80 Jt</div></div>
+    </div>
+  </div>
+  <div class="tab-pane" id="aiml-glossary">
+    <div class="sec-head"><div class="sec-eyebrow">Kamus Istilah</div><h2 class="sec-title">Glosarium AI/ML</h2></div>
+    <div class="gloss-grid">
+      <div class="gloss-card"><div class="gloss-term">Machine Learning</div><div class="gloss-def">Cabang AI di mana komputer belajar dari data tanpa diprogram secara eksplisit untuk setiap aturan.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Neural Network</div><div class="gloss-def">Model komputasi terinspirasi otak manusia — terdiri dari neuron buatan yang terhubung dalam lapisan.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Training</div><div class="gloss-def">Proses mengajari model ML dengan memberikan banyak contoh data sehingga ia bisa mengenali pola.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Overfitting</div><div class="gloss-def">Model terlalu hafal data training sehingga buruk pada data baru — seperti murid yang hafal soal tapi tidak paham konsep.</div></div>
+      <div class="gloss-card"><div class="gloss-term">LLM</div><div class="gloss-def">Large Language Model — model AI yang dilatih pada miliaran teks. Contoh: GPT-4, Gemini, Llama.</div></div>
+      <div class="gloss-card"><div class="gloss-term">Fine-tuning</div><div class="gloss-def">Melatih ulang model pretrained pada data spesifik agar lebih ahli di domain tertentu.</div></div>
+      <div class="gloss-card"><div class="gloss-term">RAG</div><div class="gloss-def">Retrieval Augmented Generation — teknik agar LLM bisa menjawab berdasarkan dokumen kamu sendiri.</div></div>
+      <div class="gloss-card"><div class="gloss-term">MLOps</div><div class="gloss-def">Praktik untuk deploy, monitoring, dan maintenance model ML di production secara otomatis.</div></div>
+    </div>
+  </div>
+</div><!-- /panel-ai-ml -->
+
+
+<!-- ════════════════════════════════════════
+     PANEL 3: FULL STACK DEV
+════════════════════════════════════════ -->
+<div class="career-panel" id="panel-fullstack">
+  <div class="panel-hero">
+    <div class="hero-top">
+      <div class="hero-emoji">💻</div>
+      <div class="hero-info">
+        <div class="hero-cat">Pengembangan Web</div>
+        <h1 class="hero-title">Full Stack Developer</h1>
+        <p class="hero-subtitle">Membangun aplikasi web dari tampilan depan hingga server di belakangnya — profesi serbaguna yang paling banyak lowongannya di Indonesia.</p>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 10 Jt</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 25 Jt+</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">10–18 Bln</div></div>
+      <div class="stat-chip"><div class="stat-chip-label">Lowongan</div><div class="stat-chip-val green">🔥 Terbanyak</div></div>
+    </div>
+  </div>
+  <div class="progress-bar-wrap">
+    <div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-fullstack">0%</span></div>
+    <div class="pb-track"><div class="pb-fill" id="progress-fullstack" style="width:0%"></div></div>
+  </div>
+  <div class="tabs-row">
+    <button class="tab-btn active" onclick="switchTab(this,'fs-overview')">📖 Pengenalan</button>
+    <button class="tab-btn" onclick="switchTab(this,'fs-roadmap')">🗺 Roadmap</button>
+    <button class="tab-btn" onclick="switchTab(this,'fs-skills')">⚡ Skill</button>
+    <button class="tab-btn" onclick="switchTab(this,'fs-resources')">🔗 Sumber Belajar</button>
+    <button class="tab-btn" onclick="switchTab(this,'fs-salary')">💰 Gaji</button>
+  </div>
+  <div class="tab-pane active" id="fs-overview">
+    <div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Full Stack Dev — Pembangun Aplikasi Lengkap</h2></div>
+    <div class="sec-body">
+      <p><strong>Frontend</strong> adalah tampilan yang kamu lihat di browser — tombol, form, animasi. <strong>Backend</strong> adalah server dan database di baliknya yang menyimpan data dan memproses logika bisnis. Full Stack Developer bisa mengerjakan keduanya.</p>
+      <p>Di startup Indonesia, Full Stack Dev adalah posisi paling dicari karena satu orang bisa membangun produk lengkap dari awal hingga siap diakses pengguna.</p>
+    </div>
+    <ul class="checklist" style="margin-top:16px;">
+      <li>Membangun halaman web yang responsif dan menarik (Frontend)</li>
+      <li>Membuat REST API yang menghubungkan frontend dan database (Backend)</li>
+      <li>Mengelola database untuk menyimpan data pengguna dan transaksi</li>
+      <li>Deploy aplikasi ke server agar bisa diakses seluruh dunia</li>
+      <li>Debugging dan memperbaiki bug di seluruh layer aplikasi</li>
+    </ul>
+  </div>
+  <div class="tab-pane" id="fs-roadmap">
+    <div class="sec-head"><div class="sec-eyebrow">Panduan Belajar</div><h2 class="sec-title">Roadmap Full Stack Developer</h2></div>
+    <div class="steps">
+      <div class="step-item">
+        <div class="step-left"><div class="step-num current">1</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 1 · Bulan 1–2</div>
+          <div class="step-title">HTML, CSS &amp; JavaScript Dasar</div>
+          <div class="step-desc">Trio fundamental web development. HTML = struktur, CSS = tampilan, JavaScript = interaksi. Semua website dibangun di atas ini.</div>
+          <div class="step-dur">⏱ 8 minggu · 2 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>HTML: tag, form, tabel, link, semantic elements</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>CSS: flexbox, grid, responsive, animasi</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>JavaScript: variabel, fungsi, DOM, fetch API</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Buat website personal dan publish di GitHub Pages</div>
+          </div>
+          <div class="step-links">
+            <a href="https://www.freecodecamp.org/learn/responsive-web-design/" target="_blank" class="step-link free">🆓 freeCodeCamp — HTML &amp; CSS</a>
+            <a href="https://javascript.info" target="_blank" class="step-link free">📘 JavaScript.info</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">2</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 2 · Bulan 2–4</div>
+          <div class="step-title">React.js — Framework Frontend Modern</div>
+          <div class="step-dur">⏱ 8 minggu · 2 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>React: component, props, state, hooks</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>React Router: navigasi halaman</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Buat mini app: to-do list, weather app, movie finder</div>
+          </div>
+          <div class="step-links">
+            <a href="https://react.dev/learn" target="_blank" class="step-link free">⚛ React.dev — Tutorial Resmi</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">3</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 3 · Bulan 4–6</div>
+          <div class="step-title">Backend: Node.js / Express</div>
+          <div class="step-dur">⏱ 8 minggu · 2.5 jam/hari</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Node.js: event loop, modules, npm</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Express.js: routing, middleware, REST API</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Autentikasi: JWT, bcrypt password hashing</div>
+          </div>
+          <div class="step-links">
+            <a href="https://nodejs.org/en/learn" target="_blank" class="step-link free">🟢 Node.js — Panduan Resmi</a>
+            <a href="https://www.theodinproject.com/paths/full-stack-javascript" target="_blank" class="step-link free">⚔ The Odin Project — Full Stack</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">4</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 4 · Bulan 6–8</div>
+          <div class="step-title">Database &amp; Deployment</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>PostgreSQL — database relasional wajib</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>MongoDB — untuk data fleksibel</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Deploy: Vercel (frontend), Railway (backend), Supabase (DB)</div>
+          </div>
+          <div class="step-links">
+            <a href="https://vercel.com" target="_blank" class="step-link free">▲ Vercel — Deploy Frontend</a>
+            <a href="https://railway.app" target="_blank" class="step-link free">🚂 Railway — Deploy Backend</a>
+          </div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-left"><div class="step-num">5</div></div>
+        <div class="step-right">
+          <div class="step-phase">Fase 5 · Bulan 8–14</div>
+          <div class="step-title">Portofolio &amp; Cari Kerja</div>
+          <div class="step-tasks">
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Project 1: E-commerce mini (React + Node + PostgreSQL)</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Project 2: Aplikasi real-time chat (Socket.io)</div>
+            <div class="task"><div class="task-check" onclick="toggleTask(this,'fullstack')"></div>Project 3: SaaS mini dengan autentikasi dan payment</div>
+          </div>
+          <div class="step-links">
+            <a href="https://nextjs.org/learn" target="_blank" class="step-link free">▲ Next.js — Full Stack Framework</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="tab-pane" id="fs-skills">
+    <div class="sec-head"><div class="sec-eyebrow">Tools &amp; Teknologi</div><h2 class="sec-title">Tech Stack Full Stack Developer</h2></div>
+    <div class="skill-grid">
+      <div class="skill-card"><div class="sc-icon">🌐</div><div class="sc-name">HTML &amp; CSS</div><div class="sc-level">WAJIB — Dasar Semua</div><div class="sc-bar"><div class="sc-fill" style="width:100%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🟨</div><div class="sc-name">JavaScript</div><div class="sc-level">WAJIB MUTLAK</div><div class="sc-bar"><div class="sc-fill" style="width:100%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">⚛</div><div class="sc-name">React.js</div><div class="sc-level">WAJIB — Standar Industri</div><div class="sc-bar"><div class="sc-fill" style="width:90%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🟢</div><div class="sc-name">Node.js + Express</div><div class="sc-level">WAJIB — Backend JS</div><div class="sc-bar"><div class="sc-fill" style="width:85%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🐘</div><div class="sc-name">PostgreSQL</div><div class="sc-level">WAJIB — Database</div><div class="sc-bar"><div class="sc-fill" style="width:80%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🐙</div><div class="sc-name">Git &amp; GitHub</div><div class="sc-level">WAJIB — Version Control</div><div class="sc-bar"><div class="sc-fill" style="width:90%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">▲</div><div class="sc-name">Next.js</div><div class="sc-level">SANGAT DIREKOMENDASIKAN</div><div class="sc-bar"><div class="sc-fill" style="width:75%"></div></div></div>
+      <div class="skill-card"><div class="sc-icon">🐋</div><div class="sc-name">Docker Dasar</div><div class="sc-level">NILAI PLUS</div><div class="sc-bar"><div class="sc-fill" style="width:55%"></div></div></div>
+    </div>
+  </div>
+  <div class="tab-pane" id="fs-resources">
+    <div class="sec-head"><div class="sec-eyebrow">Sumber Belajar</div><h2 class="sec-title">Resource Terbaik Full Stack</h2></div>
+    <div class="table-wrap">
+      <table class="res-table">
+        <tr><th>Platform</th><th>Konten</th><th>Level</th><th>Biaya</th></tr>
+        <tr><td><a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp</a></td><td>Kurikulum lengkap HTML→React→Node dengan sertifikat</td><td>Semua Level</td><td><span class="tag tag-free">100% GRATIS</span></td></tr>
+        <tr><td><a href="https://www.theodinproject.com" target="_blank">The Odin Project</a></td><td>Kurikulum open-source terlengkap untuk Full Stack</td><td>Pemula–Mahir</td><td><span class="tag tag-free">100% GRATIS</span></td></tr>
+        <tr><td><a href="https://javascript.info" target="_blank">JavaScript.info</a></td><td>Buku JavaScript terlengkap dan terbaik di internet</td><td>Pemula–Mahir</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://react.dev" target="_blank">React.dev</a></td><td>Tutorial resmi React — sangat interaktif</td><td>Pemula–Menengah</td><td><span class="tag tag-free">GRATIS</span></td></tr>
+        <tr><td><a href="https://www.dicoding.com/academies/219" target="_blank">Dicoding — Web</a></td><td>Frontend &amp; Backend dalam Bahasa Indonesia</td><td>Pemula</td><td><span class="tag tag-cert">Sertifikat</span></td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="tab-pane" id="fs-salary">
+    <div class="sec-head"><div class="sec-eyebrow">Prospek Gaji</div><h2 class="sec-title">Gaji Full Stack Developer di Indonesia</h2></div>
+    <div class="salary-wrap">
+      <div class="salary-row"><div class="sr-label">Junior (0–2 thn)</div><div class="sr-track"><div class="sr-fill" style="width:38%"></div></div><div class="sr-val">Rp 10–15 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Mid (2–4 thn)</div><div class="sr-track"><div class="sr-fill" style="width:62%"></div></div><div class="sr-val">Rp 15–22 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Senior (4+ thn)</div><div class="sr-track"><div class="sr-fill" style="width:85%"></div></div><div class="sr-val">Rp 22–35 Jt</div></div>
+      <div class="salary-row"><div class="sr-label">Tech Lead</div><div class="sr-track"><div class="sr-fill" style="width:100%"></div></div><div class="sr-val">Rp 35–60 Jt</div></div>
+    </div>
+  </div>
+</div><!-- /panel-fullstack -->
+
+
+<!-- Panels 4-10: UI/UX, Cybersec, DigMkt, Cloud, BizDev, Content, Finance -->
+<!-- Simplified but complete panels -->
+
+<div class="career-panel" id="panel-uiux">
+  <div class="panel-hero">
+    <div class="hero-top"><div class="hero-emoji">🎨</div><div class="hero-info"><div class="hero-cat">Desain &amp; Kreativitas</div><h1 class="hero-title">UI/UX Designer</h1><p class="hero-subtitle">Merancang pengalaman digital yang indah dan mudah digunakan — setiap aplikasi yang kamu suka adalah hasil kerja UI/UX Designer yang handal.</p></div></div>
+    <div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 7 Jt</div></div><div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 20 Jt+</div></div><div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">6–10 Bln</div></div><div class="stat-chip"><div class="stat-chip-label">Kesulitan</div><div class="stat-chip-val orange">⭐⭐⭐</div></div></div>
+  </div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-uiux">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-uiux" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'ux-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'ux-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'ux-resources')">🔗 Sumber Belajar</button><button class="tab-btn" onclick="switchTab(this,'ux-salary')">💰 Gaji</button></div>
+  <div class="tab-pane active" id="ux-overview">
+    <div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">UI vs UX — Apa Bedanya?</h2></div>
+    <div class="sec-body"><p><strong>UI (User Interface)</strong> adalah tampilan visual produk — warna, tipografi, tombol, ikon, layout. UI Designer membuat produk terlihat indah dan konsisten.</p><p><strong>UX (User Experience)</strong> adalah keseluruhan pengalaman pengguna — apakah mudah digunakan? Di Indonesia, sebagian besar perusahaan mencari satu orang yang bisa melakukan keduanya.</p></div>
+    <ul class="checklist" style="margin-top:16px;"><li>Melakukan riset pengguna: wawancara, survei, usability testing</li><li>Membuat wireframe dan prototype di Figma</li><li>Mendesain tampilan final yang siap diserahkan ke developer</li><li>Membuat design system dan komponen yang konsisten</li></ul>
+  </div>
+  <div class="tab-pane" id="ux-roadmap">
+    <div class="sec-head"><div class="sec-eyebrow">Panduan Belajar</div><h2 class="sec-title">Roadmap UI/UX Designer</h2></div>
+    <div class="steps">
+      <div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Bulan 1–2</div><div class="step-title">Dasar Desain &amp; Figma</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Prinsip desain: color theory, typography, whitespace</div><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Kuasai Figma: tools, auto layout, components, prototyping</div><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Redesign 3 aplikasi populer sebagai latihan</div></div><div class="step-links"><a href="https://www.figma.com/resources/learn-design/" target="_blank" class="step-link free">🎨 Figma Learn Design — Gratis</a></div></div></div>
+      <div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 2–5</div><div class="step-title">UX Research &amp; Design Thinking</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>User research: interview, survei, persona</div><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Wireframing: low-fidelity hingga high-fidelity</div><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Usability testing dan analisis hasil</div></div><div class="step-links"><a href="https://www.nngroup.com/articles/" target="_blank" class="step-link free">📖 Nielsen Norman Group — Gratis</a></div></div></div>
+      <div class="step-item"><div class="step-left"><div class="step-num">3</div></div><div class="step-right"><div class="step-phase">Fase 3 · Bulan 5–8</div><div class="step-title">Portofolio &amp; Case Study</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Buat 3 case study lengkap: problem → research → solution</div><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Publish portfolio di Behance atau website personal</div><div class="task"><div class="task-check" onclick="toggleTask(this,'uiux')"></div>Ikuti UI/UX challenge di Dribbble</div></div><div class="step-links"><a href="https://www.behance.net" target="_blank" class="step-link free">🎭 Behance — Portfolio Gratis</a><a href="https://dribbble.com" target="_blank" class="step-link free">🏀 Dribbble — UI Challenge</a></div></div></div>
+    </div>
+  </div>
+  <div class="tab-pane" id="ux-resources">
+    <div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://www.figma.com/resources/learn-design/" target="_blank">Figma Learn</a></td><td>Tutorial resmi Figma dari dasar hingga advanced</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://www.google.com/design/spec/" target="_blank">Material Design</a></td><td>Panduan desain resmi Google — standar industri</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://www.coursera.org/professional-certificates/google-ux-design" target="_blank">Google UX Design Cert</a></td><td>Sertifikat profesional Google untuk UX — sangat diakui</td><td><span class="tag tag-paid">Audit Gratis</span></td></tr></table></div>
+  </div>
+  <div class="tab-pane" id="ux-salary">
+    <div class="salary-wrap"><div class="salary-row"><div class="sr-label">Junior (0–2 thn)</div><div class="sr-track"><div class="sr-fill" style="width:32%"></div></div><div class="sr-val">Rp 7–12 Jt</div></div><div class="salary-row"><div class="sr-label">Mid (2–4 thn)</div><div class="sr-track"><div class="sr-fill" style="width:58%"></div></div><div class="sr-val">Rp 12–18 Jt</div></div><div class="salary-row"><div class="sr-label">Senior (4+ thn)</div><div class="sr-track"><div class="sr-fill" style="width:80%"></div></div><div class="sr-val">Rp 18–25 Jt</div></div><div class="salary-row"><div class="sr-label">Head of Design</div><div class="sr-track"><div class="sr-fill" style="width:95%"></div></div><div class="sr-val">Rp 30–50 Jt</div></div></div>
+  </div>
+</div><!-- /panel-uiux -->
+
+<div class="career-panel" id="panel-cybersec">
+  <div class="panel-hero">
+    <div class="hero-top"><div class="hero-emoji">🔐</div><div class="hero-info"><div class="hero-cat">Keamanan Digital</div><h1 class="hero-title">Cybersecurity Engineer</h1><p class="hero-subtitle">Melindungi sistem, data, dan infrastruktur digital dari ancaman peretas — profesi yang gaji awalnya sudah sangat kompetitif dan permintaannya terus meningkat.</p></div></div>
+    <div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 12 Jt</div></div><div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 30 Jt+</div></div><div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">10–16 Bln</div></div><div class="stat-chip"><div class="stat-chip-label">Tren</div><div class="stat-chip-val green">🔥 Sangat Dicari</div></div></div>
+  </div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-cybersec">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-cybersec" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'cs-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'cs-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'cs-resources')">🔗 Sumber Belajar</button><button class="tab-btn" onclick="switchTab(this,'cs-salary')">💰 Gaji</button></div>
+  <div class="tab-pane active" id="cs-overview">
+    <div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Cybersecurity — Garda Terakhir Digital</h2></div>
+    <div class="sec-body"><p>Setiap tahun Indonesia mengalami jutaan serangan siber. Cybersecurity Engineer bertugas memastikan sistem tetap aman dari ancaman tersebut. Jalur karir meliputi Penetration Tester (hacker legal), SOC Analyst, Security Engineer, hingga CISO.</p></div>
+    <ul class="checklist" style="margin-top:16px;"><li>Penetration testing: mencari celah keamanan sebelum peretas menemukannya</li><li>SOC Analyst: monitoring dan respons insiden keamanan 24/7</li><li>Forensik digital: investigasi setelah terjadi serangan</li><li>Keamanan aplikasi: code review dan vulnerability assessment</li></ul>
+  </div>
+  <div class="tab-pane" id="cs-roadmap">
+    <div class="sec-head"><div class="sec-eyebrow">Panduan Belajar</div><h2 class="sec-title">Roadmap Cybersecurity</h2></div>
+    <div class="steps">
+      <div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Bulan 1–3</div><div class="step-title">Networking &amp; Linux Dasar</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Jaringan: TCP/IP, DNS, HTTP/S, OSI model</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Linux command line: navigasi, permission, processes</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Selesaikan Pre-Security Path di TryHackMe</div></div><div class="step-links"><a href="https://tryhackme.com/path/outline/presecurity" target="_blank" class="step-link free">🕹 TryHackMe — Pre-Security</a><a href="https://overthewire.org/wargames/bandit/" target="_blank" class="step-link free">⚔ OverTheWire — Linux</a></div></div></div>
+      <div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 3–7</div><div class="step-title">Ethical Hacking Dasar</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Web vulnerabilities: SQL injection, XSS, CSRF, IDOR</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Kali Linux: install dan gunakan tools pentest</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Selesaikan Jr Pentester Path di TryHackMe</div></div><div class="step-links"><a href="https://portswigger.net/web-security" target="_blank" class="step-link free">🎯 PortSwigger Web Academy — GRATIS</a><a href="https://www.hackthebox.com" target="_blank" class="step-link free">📦 HackTheBox</a></div></div></div>
+      <div class="step-item"><div class="step-left"><div class="step-num">3</div></div><div class="step-right"><div class="step-phase">Fase 3 · Bulan 7–12</div><div class="step-title">Sertifikasi Profesional</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>CompTIA Security+ — entry-level paling diakui</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cybersec')"></div>Ikut kompetisi CTF (Capture The Flag) lokal Indonesia</div></div><div class="step-links"><a href="https://www.comptia.org/certifications/security" target="_blank" class="step-link">🛡 CompTIA Security+</a><a href="https://www.sans.org/cyberaces/" target="_blank" class="step-link free">🎓 SANS CyberAces — Gratis</a></div></div></div>
+    </div>
+  </div>
+  <div class="tab-pane" id="cs-resources">
+    <div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://tryhackme.com" target="_blank">TryHackMe</a></td><td>Belajar cybersecurity dengan gamifikasi — sangat fun</td><td><span class="tag tag-free">Free Tier</span></td></tr><tr><td><a href="https://portswigger.net/web-security" target="_blank">PortSwigger Academy</a></td><td>Web security terlengkap dari dasar hingga advanced</td><td><span class="tag tag-free">100% GRATIS</span></td></tr><tr><td><a href="https://www.hackthebox.com" target="_blank">HackTheBox</a></td><td>Platform CTF untuk mengasah kemampuan hacking legal</td><td><span class="tag tag-free">Free Tier</span></td></tr></table></div>
+  </div>
+  <div class="tab-pane" id="cs-salary">
+    <div class="salary-wrap"><div class="salary-row"><div class="sr-label">Junior SOC</div><div class="sr-track"><div class="sr-fill" style="width:40%"></div></div><div class="sr-val">Rp 12–18 Jt</div></div><div class="salary-row"><div class="sr-label">Pentester Mid</div><div class="sr-track"><div class="sr-fill" style="width:65%"></div></div><div class="sr-val">Rp 18–25 Jt</div></div><div class="salary-row"><div class="sr-label">Senior SecEng</div><div class="sr-track"><div class="sr-fill" style="width:88%"></div></div><div class="sr-val">Rp 25–35 Jt</div></div><div class="salary-row"><div class="sr-label">CISO / Head</div><div class="sr-track"><div class="sr-fill" style="width:100%"></div></div><div class="sr-val">Rp 40–80 Jt</div></div></div>
+  </div>
+</div>
+
+<!-- Panels 6-10 (ringkas) -->
+<div class="career-panel" id="panel-digmkt">
+  <div class="panel-hero"><div class="hero-top"><div class="hero-emoji">📱</div><div class="hero-info"><div class="hero-cat">Pemasaran Digital</div><h1 class="hero-title">Digital Marketing Specialist</h1><p class="hero-subtitle">Strategi pemasaran online yang mendorong pertumbuhan bisnis — dari SEO, iklan berbayar, media sosial, hingga email marketing yang menghasilkan penjualan nyata.</p></div></div><div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 6 Jt</div></div><div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 18 Jt+</div></div><div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">4–8 Bln</div></div></div></div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-digmkt">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-digmkt" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'dm-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'dm-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'dm-resources')">🔗 Sumber Belajar</button></div>
+  <div class="tab-pane active" id="dm-overview"><div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Digital Marketing — Mesin Pertumbuhan Bisnis</h2></div><div class="sec-body"><p>Indonesia dengan 200 juta+ pengguna internet aktif dan market e-commerce yang terus meledak, keahlian digital marketing adalah tiket emas menuju karir yang sangat diminati.</p></div><ul class="checklist" style="margin-top:16px;"><li><strong>SEO Specialist:</strong> Membuat website muncul di halaman pertama Google</li><li><strong>SEM/PPC:</strong> Mengelola iklan berbayar Google Ads &amp; Meta Ads</li><li><strong>Social Media Manager:</strong> Strategi konten dan pertumbuhan followers</li><li><strong>Email Marketer:</strong> Kampanye email yang mengkonversi leads</li></ul></div>
+  <div class="tab-pane" id="dm-roadmap"><div class="steps"><div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Bulan 1</div><div class="step-title">Dasar Marketing Digital</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>Marketing funnel: Awareness → Consideration → Conversion</div><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>Google Digital Marketing (Coursera) — gratis bersertifikat</div></div><div class="step-links"><a href="https://learndigital.withgoogle.com/digitalgarage" target="_blank" class="step-link free">🔍 Google Digital Garage</a><a href="https://academy.hubspot.com/courses/digital-marketing" target="_blank" class="step-link free">🧲 HubSpot Academy</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 2–3</div><div class="step-title">SEO &amp; Content Strategy</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>On-page SEO: keyword research, meta tag, konten berkualitas</div><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>Google Search Console dan Analytics 4</div></div><div class="step-links"><a href="https://moz.com/beginners-guide-to-seo" target="_blank" class="step-link free">📈 Moz Guide to SEO</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">3</div></div><div class="step-right"><div class="step-phase">Fase 3 · Bulan 3–5</div><div class="step-title">Paid Advertising</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>Google Ads: Search, Display, Shopping</div><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>Meta Ads: targeting, A/B test</div><div class="task"><div class="task-check" onclick="toggleTask(this,'digmkt')"></div>Sertifikasi Google Ads (gratis di Skillshop)</div></div><div class="step-links"><a href="https://skillshop.withgoogle.com" target="_blank" class="step-link free">🔍 Google Skillshop</a><a href="https://www.meta.com/business/learn/certification" target="_blank" class="step-link free">📘 Meta Blueprint</a></div></div></div></div></div>
+  <div class="tab-pane" id="dm-resources"><div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://learndigital.withgoogle.com/digitalgarage" target="_blank">Google Digital Garage</a></td><td>Kursus digital marketing resmi Google</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://academy.hubspot.com" target="_blank">HubSpot Academy</a></td><td>Inbound marketing, email, content, SEO</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://skillshop.withgoogle.com" target="_blank">Google Skillshop</a></td><td>Sertifikasi Google Ads, Analytics, Search Console</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://moz.com/learn/seo" target="_blank">Moz Learn SEO</a></td><td>SEO dari dasar hingga advanced</td><td><span class="tag tag-free">GRATIS</span></td></tr></table></div></div>
+</div>
+
+<div class="career-panel" id="panel-cloud">
+  <div class="panel-hero"><div class="hero-top"><div class="hero-emoji">☁️</div><div class="hero-info"><div class="hero-cat">Infrastruktur &amp; Operasi</div><h1 class="hero-title">Cloud / DevOps Engineer</h1><p class="hero-subtitle">Membangun dan mengelola infrastruktur digital modern — memastikan aplikasi berjalan cepat, andal, dan skalabel untuk jutaan pengguna.</p></div></div><div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 12 Jt</div></div><div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 35 Jt+</div></div><div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">10–16 Bln</div></div></div></div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-cloud">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-cloud" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'cl-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'cl-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'cl-resources')">🔗 Sumber Belajar</button></div>
+  <div class="tab-pane active" id="cl-overview"><div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Cloud &amp; DevOps — Fondasi Aplikasi Modern</h2></div><div class="sec-body"><p><strong>Cloud</strong> adalah server-server raksasa milik AWS, Google, atau Microsoft yang bisa disewa sesuai kebutuhan. <strong>DevOps</strong> menggabungkan Development dan Operations — memastikan kode di-deploy dengan cepat, aman, dan otomatis.</p></div><ul class="checklist" style="margin-top:16px;"><li>Membangun dan mengelola server di cloud (AWS/GCP/Azure)</li><li>Mengotomasi deployment dengan CI/CD pipeline</li><li>Container orchestration dengan Kubernetes</li><li>Infrastructure as Code dengan Terraform</li></ul></div>
+  <div class="tab-pane" id="cl-roadmap"><div class="steps"><div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Bulan 1–3</div><div class="step-title">Linux &amp; Networking Mahir</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'cloud')"></div>Linux command line mahir: systemd, cron, networking</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cloud')"></div>Scripting: Bash dan Python untuk otomasi</div></div><div class="step-links"><a href="https://linuxjourney.com" target="_blank" class="step-link free">🐧 Linux Journey</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 3–6</div><div class="step-title">Docker &amp; Kubernetes</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'cloud')"></div>Docker: image, container, Docker Compose</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cloud')"></div>Kubernetes: pods, deployments, services</div></div><div class="step-links"><a href="https://docs.docker.com/get-started/" target="_blank" class="step-link free">🐋 Docker Tutorial</a><a href="https://kubernetes.io/docs/tutorials/" target="_blank" class="step-link free">⎈ Kubernetes Tutorial</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">3</div></div><div class="step-right"><div class="step-phase">Fase 3 · Bulan 6–10</div><div class="step-title">Cloud Provider &amp; Sertifikasi</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'cloud')"></div>AWS atau GCP: compute, storage, networking, IAM</div><div class="task"><div class="task-check" onclick="toggleTask(this,'cloud')"></div>Sertifikasi AWS Cloud Practitioner</div></div><div class="step-links"><a href="https://aws.amazon.com/free/" target="_blank" class="step-link free">☁ AWS Free Tier</a><a href="https://cloud.google.com/free" target="_blank" class="step-link free">🌈 Google Cloud Free</a></div></div></div></div></div>
+  <div class="tab-pane" id="cl-resources"><div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://aws.amazon.com/training/digital/" target="_blank">AWS Training</a></td><td>Training resmi AWS, banyak yang gratis</td><td><span class="tag tag-free">Sebagian Gratis</span></td></tr><tr><td><a href="https://cloud.google.com/training" target="_blank">Google Cloud Training</a></td><td>Learning path Google Cloud dari dasar</td><td><span class="tag tag-free">Free Tier</span></td></tr><tr><td><a href="https://roadmap.sh/devops" target="_blank">DevOps Roadmap</a></td><td>Roadmap visual lengkap dengan link belajar</td><td><span class="tag tag-free">GRATIS</span></td></tr></table></div></div>
+</div>
+
+<div class="career-panel" id="panel-bizdev">
+  <div class="panel-hero"><div class="hero-top"><div class="hero-emoji">💼</div><div class="hero-info"><div class="hero-cat">Bisnis &amp; Strategi</div><h1 class="hero-title">Business Development</h1><p class="hero-subtitle">Mengidentifikasi peluang, membangun kemitraan strategis, dan mendorong pertumbuhan bisnis — menggabungkan analisis mendalam dengan kemampuan relasi yang kuat.</p></div></div><div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 8 Jt</div></div><div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 22 Jt+</div></div><div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">6–12 Bln</div></div></div></div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-bizdev">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-bizdev" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'bd-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'bd-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'bd-resources')">🔗 Sumber Belajar</button></div>
+  <div class="tab-pane active" id="bd-overview"><div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Business Development — Jembatan Pertumbuhan</h2></div><div class="sec-body"><p>Business Developer (BD) mencari cara agar bisnis terus berkembang — berpikir jangka panjang: kemitraan strategis, pasar baru, model bisnis baru. Di startup Indonesia, BD sering jadi jembatan antara produk dan pasar.</p></div><ul class="checklist" style="margin-top:16px;"><li>Identifikasi peluang bisnis baru dan pasar yang belum terjangkau</li><li>Membangun hubungan kemitraan strategis</li><li>Negosiasi kontrak dan deal dengan klien besar (B2B)</li><li>Analisis kompetitor dan tren pasar</li></ul></div>
+  <div class="tab-pane" id="bd-roadmap"><div class="steps"><div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Bulan 1–3</div><div class="step-title">Fondasi Bisnis &amp; Strategi</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'bizdev')"></div>Business model: Canvas, SWOT, Porter's Five Forces</div><div class="task"><div class="task-check" onclick="toggleTask(this,'bizdev')"></div>Market research: TAM, SAM, SOM</div><div class="task"><div class="task-check" onclick="toggleTask(this,'bizdev')"></div>Baca: "Zero to One" dan "The Lean Startup"</div></div><div class="step-links"><a href="https://www.edx.org/learn/business-development" target="_blank" class="step-link free">📚 edX Business Dev</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 3–6</div><div class="step-title">Sales &amp; Negosiasi</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'bizdev')"></div>Teknik negosiasi: BATNA, win-win strategies</div><div class="task"><div class="task-check" onclick="toggleTask(this,'bizdev')"></div>CRM: HubSpot (gratis), pipeline management</div></div><div class="step-links"><a href="https://academy.hubspot.com/courses/inbound-sales" target="_blank" class="step-link free">🧲 HubSpot Sales Academy</a></div></div></div></div></div>
+  <div class="tab-pane" id="bd-resources"><div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://academy.hubspot.com" target="_blank">HubSpot Academy</a></td><td>Sales, CRM, Inbound Marketing bersertifikat</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://www.coursera.org/specializations/wharton-business-foundations" target="_blank">Wharton (Coursera)</a></td><td>Fondasi bisnis dari sekolah bisnis terbaik dunia</td><td><span class="tag tag-paid">Audit Gratis</span></td></tr></table></div></div>
+</div>
+
+<div class="career-panel" id="panel-content">
+  <div class="panel-hero"><div class="hero-top"><div class="hero-emoji">🎬</div><div class="hero-info"><div class="hero-cat">Ekonomi Kreator</div><h1 class="hero-title">Content Creator / Video Editor</h1><p class="hero-subtitle">Membuat konten digital yang menghibur, mendidik, dan menginspirasi jutaan orang — karir paling demokratis yang bisa dimulai hanya dengan smartphone.</p></div></div><div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Modal Awal</div><div class="stat-chip-val orange">Smartphone</div></div><div class="stat-chip"><div class="stat-chip-label">Potensi</div><div class="stat-chip-val green">Tak Terbatas</div></div><div class="stat-chip"><div class="stat-chip-label">Waktu Belajar</div><div class="stat-chip-val">3–6 Bln</div></div></div></div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-content">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-content" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'cc-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'cc-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'cc-resources')">🔗 Tools &amp; Belajar</button></div>
+  <div class="tab-pane active" id="cc-overview"><div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Content Creator — Profesi Masa Kini</h2></div><div class="sec-body"><p>Indonesia adalah salah satu pasar konten digital terbesar di dunia. Ada dua jalur: <strong>Content Creator independen</strong> (channel sendiri, monetisasi mandiri) atau <strong>Content Creator karyawan</strong> (bekerja di perusahaan membuat konten untuk brand mereka).</p></div><ul class="checklist" style="margin-top:16px;"><li><strong>YouTuber/TikToker:</strong> Video dengan monetisasi platform</li><li><strong>Podcaster:</strong> Audio konten yang diminati profesional</li><li><strong>Video Editor Freelance:</strong> Edit video untuk YouTuber atau brand</li><li><strong>Copywriter:</strong> Menulis untuk website, blog, media sosial</li></ul></div>
+  <div class="tab-pane" id="cc-roadmap"><div class="steps"><div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Minggu 1–4</div><div class="step-title">Pilih Niche &amp; Storytelling</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Identifikasi niche yang kamu kuasai dan diminati pasar</div><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Pelajari struktur konten: hook, body, CTA</div><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Buat konten pertama meski belum sempurna — langsung upload!</div></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 2–3</div><div class="step-title">Teknik Video &amp; Editing</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Teknik merekam: angle, pencahayaan, suara jernih</div><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Editing mobile: CapCut (gratis, sangat powerful)</div><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Thumbnail: Canva untuk gambar menarik</div></div><div class="step-links"><a href="https://www.capcut.com" target="_blank" class="step-link free">✂ CapCut — Edit Video</a><a href="https://www.canva.com" target="_blank" class="step-link free">🎨 Canva — Thumbnail</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">3</div></div><div class="step-right"><div class="step-phase">Fase 3 · Bulan 3–6+</div><div class="step-title">Konsistensi &amp; Monetisasi</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Upload konsisten: min 1x/minggu YouTube, 3x/minggu TikTok</div><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>YouTube Partner: syarat 1000 sub + 4000 jam tayang</div><div class="task"><div class="task-check" onclick="toggleTask(this,'content')"></div>Brand deal: daftar ke Sociabuzz, Partipost</div></div><div class="step-links"><a href="https://sociabuzz.com" target="_blank" class="step-link free">🤝 Sociabuzz — Brand Deal</a></div></div></div></div></div>
+  <div class="tab-pane" id="cc-resources"><div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://www.capcut.com" target="_blank">CapCut</a></td><td>App editing video paling populer di Indonesia</td><td><span class="tag tag-free">GRATIS</span></td></tr><tr><td><a href="https://www.canva.com" target="_blank">Canva</a></td><td>Desain thumbnail, post, dan grafis konten</td><td><span class="tag tag-free">Free Tier</span></td></tr><tr><td><a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank">DaVinci Resolve</a></td><td>Software editing video profesional desktop</td><td><span class="tag tag-free">GRATIS</span></td></tr></table></div></div>
+</div>
+
+<div class="career-panel" id="panel-finance">
+  <div class="panel-hero"><div class="hero-top"><div class="hero-emoji">💰</div><div class="hero-info"><div class="hero-cat">Keuangan &amp; Akuntansi</div><h1 class="hero-title">Akuntan / Financial Analyst</h1><p class="hero-subtitle">Pilar keuangan setiap bisnis yang sehat — mengelola laporan keuangan, pajak, dan analisis investasi yang memastikan perusahaan berjalan efisien dan patuh hukum.</p></div></div><div class="hero-stats"><div class="stat-chip"><div class="stat-chip-label">Gaji Entry</div><div class="stat-chip-val orange">Rp 7 Jt</div></div><div class="stat-chip"><div class="stat-chip-label">Gaji Senior</div><div class="stat-chip-val green">Rp 20 Jt+</div></div><div class="stat-chip"><div class="stat-chip-label">Stabilitas</div><div class="stat-chip-val green">Sangat Stabil</div></div></div></div>
+  <div class="progress-bar-wrap"><div class="pb-top"><span class="pb-label">Progress Tugasmu</span><span class="pb-pct" id="pct-finance">0%</span></div><div class="pb-track"><div class="pb-fill" id="progress-finance" style="width:0%"></div></div></div>
+  <div class="tabs-row"><button class="tab-btn active" onclick="switchTab(this,'fin-overview')">📖 Pengenalan</button><button class="tab-btn" onclick="switchTab(this,'fin-roadmap')">🗺 Roadmap</button><button class="tab-btn" onclick="switchTab(this,'fin-resources')">🔗 Sumber Belajar</button></div>
+  <div class="tab-pane active" id="fin-overview"><div class="sec-head"><div class="sec-eyebrow">Apa itu</div><h2 class="sec-title">Akuntan vs Financial Analyst</h2></div><div class="sec-body"><p><strong>Akuntan</strong> bertanggung jawab mencatat, mengklasifikasikan, dan melaporkan transaksi keuangan perusahaan. <strong>Financial Analyst</strong> menganalisis data keuangan untuk membuat proyeksi dan rekomendasi investasi. Keduanya sangat dibutuhkan — setiap perusahaan legal wajib memiliki akuntan!</p></div><ul class="checklist" style="margin-top:16px;"><li>Menyusun laporan keuangan: neraca, laba rugi, arus kas</li><li>Mengelola perpajakan perusahaan (PPh, PPN)</li><li>Analisis rasio keuangan untuk evaluasi kesehatan bisnis</li><li>Financial modeling dan proyeksi keuangan</li></ul></div>
+  <div class="tab-pane" id="fin-roadmap"><div class="steps"><div class="step-item"><div class="step-left"><div class="step-num current">1</div></div><div class="step-right"><div class="step-phase">Fase 1 · Bulan 1–3</div><div class="step-title">Prinsip Akuntansi Dasar</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Persamaan akuntansi: Aset = Liabilitas + Ekuitas</div><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Laporan keuangan: neraca, L/R, arus kas</div><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Excel mahir untuk keuangan: financial modeling</div></div><div class="step-links"><a href="https://corporatefinanceinstitute.com/resources/accounting/" target="_blank" class="step-link free">💹 CFI — Akuntansi Gratis</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">2</div></div><div class="step-right"><div class="step-phase">Fase 2 · Bulan 3–6</div><div class="step-title">Perpajakan Indonesia</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>PPh Pasal 21: menghitung pajak karyawan</div><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>SPT Tahunan: lapor pajak badan dan perorangan</div><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Brevet A &amp; B: sertifikasi pajak resmi Indonesia</div></div><div class="step-links"><a href="https://www.pajak.go.id/id/edukasi" target="_blank" class="step-link free">🇮🇩 DJP — Edukasi Pajak</a><a href="https://elearning.pajak.go.id" target="_blank" class="step-link free">📖 DJP E-Learning</a></div></div></div><div class="step-item"><div class="step-left"><div class="step-num">3</div></div><div class="step-right"><div class="step-phase">Fase 3 · Bulan 6–12</div><div class="step-title">Software &amp; Sertifikasi</div><div class="step-tasks"><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Software: Accurate Online, MYOB, atau QuickBooks</div><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Sertifikasi: Brevet A&amp;B atau CAP</div><div class="task"><div class="task-check" onclick="toggleTask(this,'finance')"></div>Magang atau PKL di KAP (Kantor Akuntan Publik)</div></div><div class="step-links"><a href="https://corporatefinanceinstitute.com/courses/free/" target="_blank" class="step-link free">💹 CFI Free Courses</a></div></div></div></div></div>
+  <div class="tab-pane" id="fin-resources"><div class="table-wrap"><table class="res-table"><tr><th>Platform</th><th>Konten</th><th>Biaya</th></tr><tr><td><a href="https://www.edx.org/learn/accounting" target="_blank">edX Accounting</a></td><td>Kursus akuntansi dari universitas top dunia</td><td><span class="tag tag-free">Audit Gratis</span></td></tr><tr><td><a href="https://corporatefinanceinstitute.com/resources/accounting/" target="_blank">CFI (Corporate Finance Institute)</a></td><td>Akuntansi dan finance dari dasar hingga mahir</td><td><span class="tag tag-free">Sebagian Gratis</span></td></tr><tr><td><a href="https://elearning.pajak.go.id" target="_blank">DJP E-Learning</a></td><td>Edukasi perpajakan resmi pemerintah Indonesia</td><td><span class="tag tag-free">GRATIS</span></td></tr></table></div></div>
+</div>
+
+</main><!-- /main -->
+
+<!-- ═══ RIGHT SIDEBAR ═══ -->
+<aside class="sidebar">
+
+  <!-- CARD 1: Salary Comparison All Careers -->
+  <div class="sb-card purple">
+    <div class="sb-title"><span class="sb-title-icon">💰</span> Gaji Tertinggi per Karir</div>
+    <div class="salary-heatmap" id="sbSalaryHeatmap">
+      <div class="sh-row"><span class="sh-label">Data Analyst</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="57%">Rp 20 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">AI/ML Engineer</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="86%">Rp 30 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">Full Stack</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="71%">Rp 25 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">UI/UX</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="57%">Rp 20 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">Cybersec</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="86%">Rp 30 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">Cloud/DevOps</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="100%">Rp 35 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">BizDev</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="63%">Rp 22 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">Dig. Mktg</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="51%">Rp 18 Jt</div></div></div>
+      <div class="sh-row"><span class="sh-label">Content</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="100%">Rp 50 Jt+</div></div></div>
+      <div class="sh-row"><span class="sh-label">Finance</span><div class="sh-bar-wrap"><div class="sh-bar" style="width:0%" data-w="57%">Rp 20 Jt</div></div></div>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:8.5px;color:var(--text3);margin-top:10px;letter-spacing:0.3px;">*Estimasi gaji senior Indonesia 2026</div>
+  </div>
+
+  <!-- CARD 2: Quick Career Picker -->
+  <div class="sb-card cyan">
+    <div class="sb-title"><span class="sb-title-icon">⚡</span> Pilih Jalur Karir</div>
+    <div class="qp-list">
+      <div class="qp-item" onclick="showCareer('data-analyst', document.querySelector('[onclick*=data-analyst]'))">
+        <span class="qp-emoji">📊</span><div class="qp-right"><div class="qp-name">Data Analyst</div><div class="qp-sal">Rp 8–20 Jt · 8–12 Bln</div></div><span class="qp-arrow">›</span>
+      </div>
+      <div class="qp-item" onclick="showCareer('ai-ml', document.querySelector('[onclick*=ai-ml]'))">
+        <span class="qp-emoji">🤖</span><div class="qp-right"><div class="qp-name">AI / ML Engineer</div><div class="qp-sal">Rp 15–30 Jt · 12–18 Bln</div></div><span class="qp-arrow">›</span>
+      </div>
+      <div class="qp-item" onclick="showCareer('fullstack', document.querySelector('[onclick*=fullstack]'))">
+        <span class="qp-emoji">💻</span><div class="qp-right"><div class="qp-name">Full Stack Dev</div><div class="qp-sal">Rp 10–25 Jt · 10–15 Bln</div></div><span class="qp-arrow">›</span>
+      </div>
+      <div class="qp-item" onclick="showCareer('uiux', document.querySelector('[onclick*=uiux]'))">
+        <span class="qp-emoji">🎨</span><div class="qp-right"><div class="qp-name">UI/UX Designer</div><div class="qp-sal">Rp 7–20 Jt · 6–10 Bln</div></div><span class="qp-arrow">›</span>
+      </div>
+      <div class="qp-item" onclick="showCareer('cybersec', document.querySelector('[onclick*=cybersec]'))">
+        <span class="qp-emoji">🔐</span><div class="qp-right"><div class="qp-name">Cybersecurity</div><div class="qp-sal">Rp 15–30 Jt · 12–18 Bln</div></div><span class="qp-arrow">›</span>
+      </div>
+      <div class="qp-item" onclick="showCareer('cloud', document.querySelector('[onclick*=cloud]'))">
+        <span class="qp-emoji">☁️</span><div class="qp-right"><div class="qp-name">Cloud / DevOps</div><div class="qp-sal">Rp 12–35 Jt · 10–14 Bln</div></div><span class="qp-arrow">›</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 3: Study Tips -->
+  <div class="sb-card orange">
+    <div class="sb-title"><span class="sb-title-icon">💡</span> Tips Belajar Hari Ini</div>
+    <div id="tipBody" class="tip-body"></div>
+    <div id="tipAuthor" class="tip-author"></div>
+    <div class="tip-nav">
+      <div class="tip-dots" id="tipDots"></div>
+      <button class="tip-btn" onclick="nextTip()">Tip berikutnya →</button>
+    </div>
+  </div>
+
+  <!-- CARD 4: Trending Tools -->
+  <div class="sb-card green">
+    <div class="sb-title"><span class="sb-title-icon">🔥</span> Tools Paling Dicari 2026</div>
+    <div class="trending-list">
+      <span class="trend-pill tp-p">Python</span>
+      <span class="trend-pill tp-b">SQL</span>
+      <span class="trend-pill tp-g">Figma</span>
+      <span class="trend-pill tp-o">React.js</span>
+      <span class="trend-pill tp-r">Docker</span>
+      <span class="trend-pill tp-p">TensorFlow</span>
+      <span class="trend-pill tp-b">Kubernetes</span>
+      <span class="trend-pill tp-y">Tableau</span>
+      <span class="trend-pill tp-g">Node.js</span>
+      <span class="trend-pill tp-o">AWS</span>
+      <span class="trend-pill tp-r">Git</span>
+      <span class="trend-pill tp-p">TypeScript</span>
+      <span class="trend-pill tp-b">PostgreSQL</span>
+      <span class="trend-pill tp-g">Next.js</span>
+      <span class="trend-pill tp-y">Power BI</span>
+    </div>
+  </div>
+
+  <!-- CARD 5: Platform Stats -->
+  <div class="sb-card purple">
+    <div class="sb-title"><span class="sb-title-icon">📈</span> Statistik Platform</div>
+    <div class="sb-stats-row">
+      <div class="sb-stat-box"><div class="sb-stat-num accent" id="sbJalur">10</div><div class="sb-stat-label">Jalur Karir</div></div>
+      <div class="sb-stat-box"><div class="sb-stat-num green">50+</div><div class="sb-stat-label">Tools & Platform</div></div>
+      <div class="sb-stat-box"><div class="sb-stat-num cyan">100%</div><div class="sb-stat-label">Sumber Gratis</div></div>
+      <div class="sb-stat-box"><div class="sb-stat-num orange" id="sbVisited">0</div><div class="sb-stat-label">Kamu Dikunjungi</div></div>
+    </div>
+  </div>
+
+  <!-- CARD 6: Skill Demand -->
+  <div class="sb-card red">
+    <div class="sb-title"><span class="sb-title-icon">🎯</span> Demand Skill di Loker</div>
+    <div class="demand-grid">
+      <div class="demand-item hot"><div class="demand-name">Python</div><div class="demand-tag">🔥 SANGAT TINGGI</div></div>
+      <div class="demand-item hot"><div class="demand-name">SQL</div><div class="demand-tag">🔥 SANGAT TINGGI</div></div>
+      <div class="demand-item high"><div class="demand-name">React</div><div class="demand-tag">⚡ TINGGI</div></div>
+      <div class="demand-item high"><div class="demand-name">Figma</div><div class="demand-tag">⚡ TINGGI</div></div>
+      <div class="demand-item good"><div class="demand-name">Cloud</div><div class="demand-tag">✅ NAIK PESAT</div></div>
+      <div class="demand-item good"><div class="demand-name">Docker</div><div class="demand-tag">✅ NAIK PESAT</div></div>
+    </div>
+    <div style="font-size:10px;color:var(--text3);margin-top:12px;font-family:'JetBrains Mono',monospace;">Sumber: Jobstreet & Glints Indonesia Q1 2026</div>
+  </div>
+
+</aside>
+
+</div><!-- /page-wrapper -->
+
+<!-- ═══ FOOTER TICKER ═══ -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="t-pill tp-da"><span class="t-dot"></span><span class="t-name">📊 Data Analyst</span><span class="t-sal">Rp 8–20 Jt</span></span>
+    <span class="t-pill tp-ai"><span class="t-dot"></span><span class="t-name">🤖 AI/ML Engineer</span><span class="t-sal">Rp 18–30 Jt</span></span>
+    <span class="t-pill tp-fs"><span class="t-dot"></span><span class="t-name">💻 Full Stack Dev</span><span class="t-sal">Rp 10–25 Jt</span></span>
+    <span class="t-pill tp-ux"><span class="t-dot"></span><span class="t-name">🎨 UI/UX Designer</span><span class="t-sal">Rp 7–20 Jt</span></span>
+    <span class="t-pill tp-cs"><span class="t-dot"></span><span class="t-name">🔐 Cybersecurity</span><span class="t-sal">Rp 15–30 Jt</span></span>
+    <span class="t-pill tp-dm"><span class="t-dot"></span><span class="t-name">📱 Digital Marketing</span><span class="t-sal">Rp 6–18 Jt</span></span>
+    <span class="t-pill tp-cl"><span class="t-dot"></span><span class="t-name">☁️ Cloud/DevOps</span><span class="t-sal">Rp 12–35 Jt</span></span>
+    <span class="t-pill tp-bd"><span class="t-dot"></span><span class="t-name">💼 Business Dev</span><span class="t-sal">Rp 8–22 Jt</span></span>
+    <span class="t-pill tp-cc"><span class="t-dot"></span><span class="t-name">🎬 Content Creator</span><span class="t-sal">Rp 5–50 Jt</span></span>
+    <span class="t-pill tp-fi"><span class="t-dot"></span><span class="t-name">💰 Akuntan/Finance</span><span class="t-sal">Rp 7–20 Jt</span></span>
+    <!-- duplicate for seamless loop -->
+    <span class="t-pill tp-da"><span class="t-dot"></span><span class="t-name">📊 Data Analyst</span><span class="t-sal">Rp 8–20 Jt</span></span>
+    <span class="t-pill tp-ai"><span class="t-dot"></span><span class="t-name">🤖 AI/ML Engineer</span><span class="t-sal">Rp 18–30 Jt</span></span>
+    <span class="t-pill tp-fs"><span class="t-dot"></span><span class="t-name">💻 Full Stack Dev</span><span class="t-sal">Rp 10–25 Jt</span></span>
+    <span class="t-pill tp-ux"><span class="t-dot"></span><span class="t-name">🎨 UI/UX Designer</span><span class="t-sal">Rp 7–20 Jt</span></span>
+    <span class="t-pill tp-cs"><span class="t-dot"></span><span class="t-name">🔐 Cybersecurity</span><span class="t-sal">Rp 15–30 Jt</span></span>
+    <span class="t-pill tp-dm"><span class="t-dot"></span><span class="t-name">📱 Digital Marketing</span><span class="t-sal">Rp 6–18 Jt</span></span>
+    <span class="t-pill tp-cl"><span class="t-dot"></span><span class="t-name">☁️ Cloud/DevOps</span><span class="t-sal">Rp 12–35 Jt</span></span>
+    <span class="t-pill tp-bd"><span class="t-dot"></span><span class="t-name">💼 Business Dev</span><span class="t-sal">Rp 8–22 Jt</span></span>
+    <span class="t-pill tp-cc"><span class="t-dot"></span><span class="t-name">🎬 Content Creator</span><span class="t-sal">Rp 5–50 Jt</span></span>
+    <span class="t-pill tp-fi"><span class="t-dot"></span><span class="t-name">💰 Akuntan/Finance</span><span class="t-sal">Rp 7–20 Jt</span></span>
+  </div>
+</div>
+
+<script>
+// ── KARIR NAV ──
+const visitedSet = new Set();
+
+function showCareer(id, triggerEl) {
+  document.querySelectorAll('.career-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.karir-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.nav-pill-btn').forEach(b => b.classList.remove('active'));
+
+  const panel = document.getElementById('panel-' + id);
+  if (panel) { panel.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+
+  // sync both navs
+  document.querySelectorAll('.karir-btn').forEach(b => {
+    if (b.getAttribute('onclick') && b.getAttribute('onclick').includes("'" + id + "'")) b.classList.add('active');
+  });
+  document.querySelectorAll('.nav-pill-btn').forEach(b => {
+    if (b.getAttribute('onclick') && b.getAttribute('onclick').includes("'" + id + "'")) b.classList.add('active');
+  });
+
+  visitedSet.add(id);
+  document.getElementById('globalProgress').textContent = visitedSet.size + ' / 10 dikunjungi';
+  const sbV = document.getElementById('sbVisited');
+  if (sbV) sbV.textContent = visitedSet.size;
+
+  // animate salary bars
+  setTimeout(() => {
+    document.querySelectorAll('#panel-' + id + ' .sr-fill').forEach(f => {
+      const w = f.style.width; f.style.width = '0%';
+      setTimeout(() => { f.style.width = w; }, 80);
+    });
+  }, 100);
+
+  // scroll karir nav into view on mobile
+  if (triggerEl) {
+    triggerEl.scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'});
+  }
+}
+
+// ── TAB SWITCHING ──
+function switchTab(btn, paneId) {
+  const panel = btn.closest('.career-panel');
+  panel.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  panel.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+  const pane = document.getElementById(paneId);
+  if (pane) pane.classList.add('active');
+}
+
+// ── TASKS / PROGRESS ──
+function toggleTask(el, key) {
+  el.classList.toggle('checked');
+  el.textContent = el.classList.contains('checked') ? '✓' : '';
+  updateProgress(key);
+}
+function updateProgress(key) {
+  const panel = document.getElementById('panel-' + key);
+  if (!panel) return;
+  const all = panel.querySelectorAll('.task-check');
+  const done = panel.querySelectorAll('.task-check.checked');
+  const pct = all.length ? Math.round(done.length / all.length * 100) : 0;
+  const f = document.getElementById('progress-' + key);
+  const p = document.getElementById('pct-' + key);
+  if (f) f.style.width = pct + '%';
+  if (p) p.textContent = pct + '%';
+}
+
+// ── FAQ ──
+document.addEventListener('click', e => {
+  const q = e.target.closest('.faq-q');
+  if (q) q.closest('.faq-item').classList.toggle('open');
+});
+
+// ── QUIZ DATA ANALYST ──
+const quizDA = [
+  { q:"Pertanyaan 1/5: Langkah PERTAMA setelah menerima data Excel berantakan dari manajer adalah?", opts:["Langsung buat grafik dari data tersebut","Periksa dulu: apakah ada data kosong, duplikat, atau salah format","Hapus semua baris yang tidak lengkap","Minta data baru yang lebih bersih dari tim IT"], correct:1, explanation:"✅ Benar! Data cleaning selalu jadi langkah pertama. Data kotor → analisis salah → keputusan bisnis keliru." },
+  { q:"Pertanyaan 2/5: Apa perbedaan utama antara MEAN dan MEDIAN?", opts:["Tidak ada bedanya","Mean = rata-rata, Median = nilai tengah yang tidak terpengaruh outlier","Median = rata-rata, Mean = nilai tengah","Mean untuk angka, Median untuk teks"], correct:1, explanation:"✅ Tepat! Median lebih robust terhadap outlier. Jika ada 1 bos bergaji Rp 100 juta, mean terlihat sangat tinggi tapi median lebih realistis." },
+  { q:"Pertanyaan 3/5: Tool SQL digunakan untuk?", opts:["Membuat grafik yang indah","Mengambil dan memanipulasi data dari database","Merekam video tutorial","Membuat presentasi PowerPoint"], correct:1, explanation:"✅ Betul! SQL adalah bahasa standar untuk berinteraksi dengan database relasional. Wajib dikuasai Data Analyst." },
+  { q:"Pertanyaan 4/5: Penjualan tiba-tiba naik 500% pada tanggal tertentu. Apa yang PERTAMA kamu curigai?", opts:["Produk memang bagus sekali","Mungkin ada data error atau event khusus (promosi, viral)","Langsung laporkan sebagai prestasi ke atasan","Abaikan karena pasti akan kembali normal"], correct:1, explanation:"✅ Tepat! Spike data ekstrem selalu perlu diinvestigasi. Bisa jadi promo, viral, atau kesalahan input data." },
+  { q:"Pertanyaan 5/5: VP bertanya: 'Kenapa penjualan turun bulan ini?' Mana respons terbaik?", opts:["'Saya tidak tahu, mungkin musim sepi'","'Saya perlu analisis data dulu. Bisa saya akses data penjualan, trafik web, dan data kompetitor?'","'Pasti karena tim sales kurang kerja keras'","'Sudah biasa kok, bulan depan pasti naik'"], correct:1, explanation:"✅ Sempurna! Data Analyst yang baik selalu menjawab dengan data, bukan asumsi." }
+];
+let curDA = 0, scoreDA = 0;
+
+function answerQuiz(key, chosen, correct) {
+  if (key === 'da') {
+    document.querySelectorAll('#q-da-opts .quiz-opt').forEach((o, i) => {
+      if (i === correct) o.classList.add('correct');
+      else if (i === chosen && chosen !== correct) o.classList.add('wrong');
+      o.style.pointerEvents = 'none';
+    });
+    const res = document.getElementById('q-da-result');
+    res.classList.add('show');
+    if (chosen === correct) { scoreDA++; res.classList.add('correct'); res.textContent = quizDA[curDA].explanation; }
+    else { res.classList.add('wrong'); res.textContent = '❌ Bukan itu. ' + quizDA[curDA].explanation; }
+    const nb = document.getElementById('q-da-next');
+    nb.classList.add('show');
+    if (curDA === quizDA.length - 1) nb.textContent = 'Lihat Hasil →';
+  }
+}
+
+function nextQuizDA() {
+  curDA++;
+  if (curDA >= quizDA.length) {
+    document.getElementById('q-da-text').textContent = '🎉 Selesai! Skor kamu: ' + scoreDA + '/' + quizDA.length;
+    document.getElementById('q-da-opts').innerHTML = '';
+    const res = document.getElementById('q-da-result');
+    res.className = 'quiz-result show correct';
+    if (scoreDA >= 4) res.textContent = '⭐ Luar biasa! Kamu punya mindset yang tepat untuk menjadi Data Analyst!';
+    else if (scoreDA >= 3) res.textContent = '👍 Bagus! Mulailah belajar SQL dan Python sekarang.';
+    else res.textContent = '💪 Jangan menyerah! Mulai dari statistik dasar dan Kaggle Learn.';
+    document.getElementById('q-da-next').classList.remove('show');
+    return;
+  }
+  const q = quizDA[curDA];
+  document.getElementById('q-da-text').textContent = q.q;
+  document.getElementById('q-da-opts').innerHTML = q.opts.map((o, i) =>
+    `<div class="quiz-opt" onclick="answerQuiz('da',${i},${q.correct})">${String.fromCharCode(65+i)}. ${o}</div>`
+  ).join('');
+  const res = document.getElementById('q-da-result');
+  res.className = 'quiz-result'; res.textContent = '';
+  document.getElementById('q-da-next').classList.remove('show');
+}
+</script>
+
+
+
+<!-- ═══════════════════════════════════════════════
+     PREMIUM FOOTER
+═══════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">🎓</div>
+      <div>
+        <div class="footer-brand-name">Akademi<span>Karir</span>.id</div>
+        <div class="footer-brand-sub">Platform Panduan Karir #1 Indonesia</div>
+      </div>
+    </div>
+    <div class="footer-stats-row">
+      <div class="footer-stat"><span class="fs-num">10+</span><span class="fs-lbl">Jalur Karir</span></div>
+      <div class="footer-stat"><span class="fs-num">50+</span><span class="fs-lbl">Tools</span></div>
+      <div class="footer-stat"><span class="fs-num">100%</span><span class="fs-lbl">Gratis</span></div>
+      <div class="footer-stat"><span class="fs-num">2026</span><span class="fs-lbl">Update</span></div>
+    </div>
+    <p class="footer-copy">Data berdasarkan laporan BPS, Jobstreet & riset industri 2025–2026. Semua link menuju situs resmi. Dibuat untuk pelajar Indonesia 🇮🇩</p>
+    <div class="footer-bottom">
+      <span>© 2026 AkademiKarir.id</span>
+      <span>·</span>
+      <span>100% Bebas Iklan</span>
+      <span>·</span>
+      <span>Made with ❤️ untuk Indonesia</span>
+    </div>
+  </div>
+</footer>
+
+<style>
+/* ══════════════════════════════════════════════
+   SITE FOOTER
+══════════════════════════════════════════════ */
+.site-footer {
+  background: linear-gradient(135deg, rgba(109,72,220,0.05), rgba(14,165,233,0.03));
+  border-top: 1px solid rgba(109,72,220,0.10);
+  padding: 40px 24px 32px;
+  margin-top: 60px;
+}
+.footer-inner {
+  max-width: 860px; margin: 0 auto;
+  display: flex; flex-direction: column; gap: 20px;
+}
+.footer-brand {
+  display: flex; align-items: center; gap: 12px;
+}
+.footer-logo {
+  width: 44px; height: 44px; border-radius: 14px;
+  background: linear-gradient(135deg, #6d48dc, #0ea5e9);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; box-shadow: 0 4px 16px rgba(109,72,220,0.25);
+}
+.footer-brand-name {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: 17px;
+  letter-spacing: -0.5px; color: #1a1035;
+}
+.footer-brand-name span { color: #6d48dc; }
+.footer-brand-sub {
+  font-size: 11px; color: rgba(26,16,53,0.4);
+  margin-top: 2px;
+}
+.footer-stats-row {
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+.footer-stat {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 10px 20px;
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(109,72,220,0.10);
+  border-radius: 12px;
+  min-width: 72px;
+}
+.fs-num {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800; font-size: 16px;
+  color: #6d48dc; letter-spacing: -0.5px;
+}
+.fs-lbl {
+  font-size: 10px; color: rgba(26,16,53,0.45);
+  margin-top: 2px; font-weight: 600;
+}
+.footer-copy {
+  font-size: 12px; line-height: 1.75;
+  color: rgba(26,16,53,0.45);
+  max-width: 560px;
+}
+.footer-bottom {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  font-size: 11px; color: rgba(26,16,53,0.35);
+  padding-top: 16px;
+  border-top: 1px solid rgba(109,72,220,0.08);
+}
+</style>
+
+<script>
+// ══════════════════════════════════════════════
+// SIDEBAR — STUDY TIPS ROTATOR
+// ══════════════════════════════════════════════
+const tips = [
+  { text: 'Belajar 1 jam setiap hari lebih efektif daripada 7 jam dalam satu hari. <strong>Konsistensi mengalahkan intensitas.</strong>', author: '— Prinsip Spaced Repetition' },
+  { text: 'Jangan hanya membaca tutorial. <strong>Buat proyek nyata</strong> dari hari pertama — sekecil apapun itu. Praktek adalah guru terbaik.', author: '— Learn by Building' },
+  { text: '<strong>Kaggle, freeCodeCamp, dan YouTube</strong> sudah cukup untuk mulai. Tidak perlu kursus berbayar di awal perjalananmu.', author: '— Tips dari Alumni' },
+  { text: 'Bangun <strong>LinkedIn profile</strong> dari sekarang. Rekruter Indonesia aktif mencari talenta bahkan sebelum mereka wisuda.', author: '— Career Strategy 2026' },
+  { text: 'Satu <strong>portfolio proyek nyata</strong> nilainya jauh lebih tinggi dari 10 sertifikat online. Tunjukkan karyamu!', author: '— HRD Tech Company' },
+  { text: 'Bergabunglah komunitas Discord atau Telegram untuk jalur karirmu. <strong>Networking = Oportunitas tersembunyi</strong> yang tidak ada di portal loker.', author: '— Community Power' },
+  { text: 'Ketika stuck, istirahat 10 menit lebih produktif dari berjam-jam memaksa diri. <strong>Otak butuh waktu konsolidasi.</strong>', author: '— Neurosains Belajar' },
+];
+let tipIdx = 0;
+function renderTip() {
+  const t = tips[tipIdx];
+  document.getElementById('tipBody').innerHTML = t.text;
+  document.getElementById('tipAuthor').textContent = t.author;
+  const dots = document.getElementById('tipDots');
+  dots.innerHTML = tips.map((_,i) => `<div class="tip-dot${i===tipIdx?' active':''}"></div>`).join('');
+}
+function nextTip() {
+  tipIdx = (tipIdx + 1) % tips.length;
+  renderTip();
+}
+renderTip();
+setInterval(nextTip, 8000);
+
+// ══════════════════════════════════════════════
+// SIDEBAR — SALARY BAR ANIMATION ON LOAD
+// ══════════════════════════════════════════════
+setTimeout(() => {
+  document.querySelectorAll('#sbSalaryHeatmap .sh-bar').forEach(bar => {
+    const target = bar.getAttribute('data-w');
+    bar.style.width = target;
+  });
+}, 400);
+</script>
+</body>
+</html>
